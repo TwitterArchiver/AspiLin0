@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2131369663602827560",
+    "created_at": "2026-12-11T15:22:56.000Z",
+    "display_text_range": [
+      8,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T16:22:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131409404012503391"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1614368575518801921",
+          "start": 0,
+          "username": "ylfu02"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131409404012503391",
+    "in_reply_to_user_id": "1614368575518801921",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131369663602827560",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ylfu02 有的有的，“大一大二应该把水课全翘了去实习”"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2131369663602827560",
+        "created_at": "2026-12-11T15:22:56.000Z",
+        "display_text_range": [
+          8,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T16:22:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131409404012503391"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1614368575518801921",
+              "start": 0,
+              "username": "ylfu02"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131409404012503391",
+        "in_reply_to_user_id": "1614368575518801921",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131369663602827560",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ylfu02 有的有的，“大一大二应该把水课全翘了去实习”"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1614368575518801921",
+        "conversation_id": "2131369663602827560",
+        "created_at": "2026-12-11T12:45:01.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T13:45:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131369663602827560"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131369663602827560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 810,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好他妈吓人啊，看到以前年级群里在说什么大一做科研balabala，大二做科研balabala，高年级balabala\n难道除了做科研以外其他实现人生价值的事情吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2131409404012503391",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 867,
+          "following_count": 776,
+          "like_count": 23235,
+          "listed_count": 2,
+          "media_count": 489,
+          "tweet_count": 5741
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-14T21:07:24.000Z",
+        "description": "Working on BCI🧠 algos. Typography, Cognitive Science, Mathematical Logic, Market Microstructure and Linguistics. Views are mine. prev. @FudanUniversity",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 151,
+                "start": 135,
+                "username": "FudanUniversity"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "10eit.github.io",
+                "end": 23,
+                "expanded_url": "http://10eit.github.io",
+                "start": 0,
+                "url": "https://t.co/OaY2iowiVi"
+              }
+            ]
+          }
+        },
+        "id": "1614368575518801921",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2131407150899487131",
+        "name": "Yanlin Fu",
+        "pinned_tweet_id": "2115456696755597652",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131278123006353408/s8ysWtse_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 398,
+          "following_count": 210,
+          "like_count": 2595,
+          "listed_count": 5,
+          "media_count": 117,
+          "tweet_count": 1721
+        },
+        "url": "https://t.co/OaY2iowiVi",
+        "username": "ylfu02",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

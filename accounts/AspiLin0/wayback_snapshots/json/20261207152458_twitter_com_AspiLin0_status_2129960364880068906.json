@@ -1,0 +1,224 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2129437957996335332",
+    "created_at": "2026-12-07T15:24:58.000Z",
+    "display_text_range": [
+      13,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T16:24:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129960364880068906"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1863256225137524736",
+          "start": 0,
+          "username": "niwanglaixi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129960364880068906",
+    "in_reply_to_user_id": "1863256225137524736",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129960071245562288",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@niwanglaixi 对哦"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2129437957996335332",
+        "created_at": "2026-12-07T15:24:58.000Z",
+        "display_text_range": [
+          13,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T16:24:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129960364880068906"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1863256225137524736",
+              "start": 0,
+              "username": "niwanglaixi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129960364880068906",
+        "in_reply_to_user_id": "1863256225137524736",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129960071245562288",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@niwanglaixi 对哦"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1863256225137524736",
+        "conversation_id": "2129437957996335332",
+        "created_at": "2026-12-07T15:23:48.000Z",
+        "display_text_range": [
+          10,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T16:23:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129960071245562288"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1360161759257104384",
+              "start": 0,
+              "username": "AspiLin0"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "204a435ce97d5de4"
+        },
+        "id": "2129960071245562288",
+        "in_reply_to_user_id": "1360161759257104384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129437957996335332",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AspiLin0 我去，在杭州嘛"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2129960364880068906",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 865,
+          "following_count": 770,
+          "like_count": 23052,
+          "listed_count": 2,
+          "media_count": 483,
+          "tweet_count": 5659
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-01T16:18:59.000Z",
+        "description": "日本語・汉语\n我是善妒的恶者，妄图寻找虚幻的光\n乌托邦/碎碎念\n喜欢我就fo我吧",
+        "id": "1863256225137524736",
+        "is_identity_verified": false,
+        "location": "Shibuya-ku, Tokyo",
+        "most_recent_tweet_id": "2129960071245562288",
+        "name": "星野ながと",
+        "pinned_tweet_id": "1973033147957993797",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1863256225137524736/1745517410",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128685046173409280/2Q8P8krg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 111,
+          "following_count": 98,
+          "like_count": 396,
+          "listed_count": 1,
+          "media_count": 10,
+          "tweet_count": 913
+        },
+        "url": "",
+        "username": "niwanglaixi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

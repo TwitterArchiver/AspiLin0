@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2129900970981388624",
+    "created_at": "2026-12-07T11:28:57.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T12:28:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129900970981388624"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/foxnaturen83/s…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/foxnaturen83/status/2129506429430317513",
+          "start": 8,
+          "url": "https://t.co/A7CZErZ1UV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129900970981388624",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129506429430317513",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "www好想这样 https://t.co/A7CZErZ1UV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 721,
+        "media_key": "3_2129506401907253248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY2GyjiaIAASIk7.jpg",
+        "width": 736
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2129900970981388624",
+        "created_at": "2026-12-07T11:28:57.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T12:28:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129900970981388624"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/foxnaturen83/s…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/foxnaturen83/status/2129506429430317513",
+              "start": 8,
+              "url": "https://t.co/A7CZErZ1UV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129900970981388624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129506429430317513",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "www好想这样 https://t.co/A7CZErZ1UV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129506401907253248"
+          ]
+        },
+        "author_id": "2127691085464096768",
+        "conversation_id": "2129506429430317513",
+        "created_at": "2026-12-06T09:21:11.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T10:21:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129506429430317513"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HhRDgwZFMH",
+              "end": 23,
+              "expanded_url": "https://x.com/FoxNaturen83/status/2129506429430317513/photo/1",
+              "media_key": "3_2129506401907253248",
+              "start": 0,
+              "url": "https://t.co/HhRDgwZFMH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129506429430317513",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2129506401907253248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 55,
+          "impression_count": 7118,
+          "like_count": 841,
+          "quote_count": 11,
+          "reply_count": 0,
+          "retweet_count": 120
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/HhRDgwZFMH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2129900970981388624",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 867,
+          "following_count": 771,
+          "like_count": 23036,
+          "listed_count": 2,
+          "media_count": 483,
+          "tweet_count": 5654
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-01T09:09:01.000Z",
+        "description": "",
+        "id": "2127691085464096768",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129893003682886098",
+        "name": "DUTE. FOX",
+        "pinned_tweet_id": "2129117534171619465",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2127691085464096768/1796116323",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127691691322900480/L87sMgfk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 416,
+          "following_count": 764,
+          "like_count": 64,
+          "listed_count": 1,
+          "media_count": 241,
+          "tweet_count": 248
+        },
+        "url": "",
+        "username": "FoxNaturen83",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

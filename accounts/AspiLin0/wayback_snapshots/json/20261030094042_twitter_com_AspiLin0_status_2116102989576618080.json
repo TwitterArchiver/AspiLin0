@@ -1,0 +1,542 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116026100673576960"
+      ],
+      "media_source_tweet_id": [
+        "2116026120445493608"
+      ]
+    },
+    "author_id": "1360161759257104384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1631434932688920576",
+          "name": "OpenAI"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1620189216029163524",
+          "name": "ChatGPT"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      }
+    ],
+    "conversation_id": "2116102989576618080",
+    "created_at": "2026-10-30T09:40:42.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T10:40:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116102989576618080"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2105640403143905280",
+          "start": 3,
+          "username": "iamtheQwen"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/q0WSabAhLZ",
+          "end": 76,
+          "expanded_url": "https://x.com/iamtheQwen/status/2116026120445493608/photo/1",
+          "media_key": "3_2116026100673576960",
+          "start": 53,
+          "url": "https://t.co/q0WSabAhLZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116102989576618080",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116026100673576960"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116026120445493608",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @iamtheQwen: 网友做的这张图更直截了当，\n\nChatGPT的Plus订阅简直狗都不爱。 https://t.co/q0WSabAhLZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1161,
+        "media_key": "3_2116026100673576960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV2ihwIagAAKn8n.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116026100673576960"
+          ],
+          "media_source_tweet_id": [
+            "2116026120445493608"
+          ]
+        },
+        "author_id": "1360161759257104384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1620189216029163524",
+              "name": "ChatGPT"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2116102989576618080",
+        "created_at": "2026-10-30T09:40:42.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T10:40:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116102989576618080"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2105640403143905280",
+              "start": 3,
+              "username": "iamtheQwen"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/q0WSabAhLZ",
+              "end": 76,
+              "expanded_url": "https://x.com/iamtheQwen/status/2116026120445493608/photo/1",
+              "media_key": "3_2116026100673576960",
+              "start": 53,
+              "url": "https://t.co/q0WSabAhLZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116102989576618080",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116026100673576960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116026120445493608",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @iamtheQwen: 网友做的这张图更直截了当，\n\nChatGPT的Plus订阅简直狗都不爱。 https://t.co/q0WSabAhLZ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116026100673576960"
+          ]
+        },
+        "author_id": "2105640403143905280",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1620189216029163524",
+              "name": "ChatGPT"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2116026120445493608",
+        "created_at": "2026-10-30T04:35:15.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T05:35:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116026120445493608"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/q0WSabAhLZ",
+              "end": 60,
+              "expanded_url": "https://x.com/iamtheQwen/status/2116026120445493608/photo/1",
+              "media_key": "3_2116026100673576960",
+              "start": 37,
+              "url": "https://t.co/q0WSabAhLZ"
+            },
+            {
+              "display_url": "x.com/iamtheqwen/sta…",
+              "end": 84,
+              "expanded_url": "https://twitter.com/iamtheqwen/status/2116002054053540261",
+              "start": 61,
+              "url": "https://t.co/NgXVan3d0y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116026120445493608",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116026100673576960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 21081,
+          "like_count": 82,
+          "quote_count": 1,
+          "reply_count": 27,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116002054053540261",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "网友做的这张图更直截了当，\n\nChatGPT的Plus订阅简直狗都不爱。 https://t.co/q0WSabAhLZ https://t.co/NgXVan3d0y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "暂空",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2116102989576618080",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101336352034074624/7MKOrvdk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 870,
+          "following_count": 769,
+          "like_count": 22619,
+          "listed_count": 2,
+          "media_count": 469,
+          "tweet_count": 5467
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T12:48:38.000Z",
+        "description": "重度AI用户兼自由职业者，用毒舌拆解AI圈、互联网平台和数字生活里的荒唐事。",
+        "id": "2105640403143905280",
+        "is_identity_verified": false,
+        "location": "北京",
+        "most_recent_tweet_id": "2116102977031450910",
+        "name": "我是倩文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105640403143905280/1791954348",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110243909070901248/yRPDwLSQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1436,
+          "following_count": 1242,
+          "like_count": 5721,
+          "listed_count": 1,
+          "media_count": 124,
+          "tweet_count": 5005
+        },
+        "url": "",
+        "username": "iamtheQwen",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

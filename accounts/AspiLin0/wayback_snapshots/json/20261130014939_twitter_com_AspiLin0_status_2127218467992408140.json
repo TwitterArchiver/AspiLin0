@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2127218467992408140",
+    "created_at": "2026-11-30T01:49:39.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T02:49:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127218467992408140"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/1337isnot1337/…",
+          "end": 44,
+          "expanded_url": "https://twitter.com/1337isnot1337/status/2127103747239333911",
+          "start": 21,
+          "url": "https://t.co/G8O7C60K7i"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127218467992408140",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127103747239333911",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "在看见这个帖子之前我简直不知道什么叫串（ https://t.co/G8O7C60K7i"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2127218467992408140",
+        "created_at": "2026-11-30T01:49:39.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T02:49:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127218467992408140"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/1337isnot1337/…",
+              "end": 44,
+              "expanded_url": "https://twitter.com/1337isnot1337/status/2127103747239333911",
+              "start": 21,
+              "url": "https://t.co/G8O7C60K7i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127218467992408140",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127103747239333911",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "在看见这个帖子之前我简直不知道什么叫串（ https://t.co/G8O7C60K7i"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2110855928937357312",
+        "conversation_id": "2127103747239333911",
+        "created_at": "2026-11-29T18:13:47.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T19:13:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127103747239333911"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127103747239333911",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 580,
+          "impression_count": 303531,
+          "like_count": 3985,
+          "quote_count": 49,
+          "reply_count": 133,
+          "retweet_count": 160
+        },
+        "reply_settings": "everyone",
+        "text": "i have it on good authority that the labs have found P ≡ NP (mod P) and will likely release the result soon (this week)"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2127218467992408140",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121999652962910208/aeJAxc67_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 859,
+          "following_count": 766,
+          "like_count": 22810,
+          "listed_count": 2,
+          "media_count": 476,
+          "tweet_count": 5561
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-15T22:11:14.000Z",
+        "description": "16 y.o.\nincoming swe intern @neuralink (implant)\nsenior @ imsa, student researcher @fermilab\nopinions are my own\ne/acc. 🇺🇸\n✨#1 alnst, banshee (rk), musk fan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 38,
+                "start": 28,
+                "username": "neuralink"
+              },
+              {
+                "end": 92,
+                "start": 83,
+                "username": "fermilab"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "itsdavis.com",
+                "end": 23,
+                "expanded_url": "http://itsdavis.com",
+                "start": 0,
+                "url": "https://t.co/4v4speKq3v"
+              }
+            ]
+          }
+        },
+        "id": "2110855928937357312",
+        "is_identity_verified": false,
+        "location": "upper mantle of the earth (ow)",
+        "most_recent_tweet_id": "2127217056181342459",
+        "name": "Cinna Davis",
+        "pinned_tweet_id": "2117682322212614503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110855928937357312/1793919150",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118472403428753408/SP8q74k5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20421,
+          "following_count": 159,
+          "like_count": 1346,
+          "listed_count": 45,
+          "media_count": 80,
+          "tweet_count": 669
+        },
+        "url": "https://t.co/4v4speKq3v",
+        "username": "1337isnot1337",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

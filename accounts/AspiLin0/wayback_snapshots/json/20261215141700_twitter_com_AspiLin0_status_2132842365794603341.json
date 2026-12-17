@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2132807373970722898",
+    "created_at": "2026-12-15T14:17:00.000Z",
+    "display_text_range": [
+      8,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T15:17:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132842365794603341"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1952043317094694912",
+          "start": 0,
+          "username": "kyvole"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132842365794603341",
+    "in_reply_to_user_id": "1952043317094694912",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132834643187753164",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kyvole 揉揉哦,期末周过去可能会好些的呀"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2132807373970722898",
+        "created_at": "2026-12-15T14:17:00.000Z",
+        "display_text_range": [
+          8,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T15:17:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132842365794603341"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1952043317094694912",
+              "start": 0,
+              "username": "kyvole"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132842365794603341",
+        "in_reply_to_user_id": "1952043317094694912",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132834643187753164",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kyvole 揉揉哦,期末周过去可能会好些的呀"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1952043317094694912",
+        "conversation_id": "2132807373970722898",
+        "created_at": "2026-12-15T13:46:19.000Z",
+        "display_text_range": [
+          10,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T14:46:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132834643187753164"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1360161759257104384",
+              "start": 0,
+              "username": "AspiLin0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132834643187753164",
+        "in_reply_to_user_id": "1360161759257104384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132816781404450880",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AspiLin0 我只想每天早上起来画一天画然后打一把肉鸽，根本不想参加各种各样的活动，看一大堆哲学书😭😭😭可是我根本没时间😭😭😭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2132842365794603341",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132116977854390272/8tGTsc0f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 873,
+          "following_count": 784,
+          "like_count": 23370,
+          "listed_count": 2,
+          "media_count": 494,
+          "tweet_count": 5797
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-03T16:26:35.000Z",
+        "description": "不知道写什么\n\n偶尔读点书的看番死宅\n微见证预警",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/kyvole",
+                "end": 23,
+                "expanded_url": "http://t.me/kyvole",
+                "start": 0,
+                "url": "https://t.co/KmXaeAJu84"
+              }
+            ]
+          }
+        },
+        "id": "1952043317094694912",
+        "is_identity_verified": false,
+        "location": "临安府",
+        "most_recent_tweet_id": "2132834643187753164",
+        "name": "言鬻凡心",
+        "pinned_tweet_id": "1999900698218287286",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1952043317094694912/1765645557",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999885236277252096/pmXG0Sot_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 91,
+          "following_count": 357,
+          "like_count": 3437,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 657
+        },
+        "url": "https://t.co/KmXaeAJu84",
+        "username": "kyvole",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

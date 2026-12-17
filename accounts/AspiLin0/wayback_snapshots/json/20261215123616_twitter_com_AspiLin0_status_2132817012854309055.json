@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2132817012854309055",
+    "created_at": "2026-12-15T12:36:16.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T13:36:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132817012854309055"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2122109676028334080",
+          "start": 3,
+          "username": "static_danshi_x"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132817012854309055",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 160
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132735306512138361",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @static_danshi_x: Los femboys tambien son personas con sentimientos, no somos juguetes sexuales ni mucho menos y no valemos solamente pa…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2132817012854309055",
+        "created_at": "2026-12-15T12:36:16.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T13:36:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132817012854309055"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2122109676028334080",
+              "start": 3,
+              "username": "static_danshi_x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132817012854309055",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 160
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132735306512138361",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @static_danshi_x: Los femboys tambien son personas con sentimientos, no somos juguetes sexuales ni mucho menos y no valemos solamente pa…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2122109676028334080",
+        "conversation_id": "2132735306512138361",
+        "created_at": "2026-12-15T07:11:36.000Z",
+        "display_text_range": [
+          0,
+          205
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T08:11:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132735306512138361"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 190,
+              "start": 183,
+              "tag": "femboy"
+            },
+            {
+              "end": 205,
+              "start": 191,
+              "tag": "femboyespañol"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132735306512138361",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 105,
+          "impression_count": 29332,
+          "like_count": 1127,
+          "quote_count": 15,
+          "reply_count": 103,
+          "retweet_count": 160
+        },
+        "reply_settings": "everyone",
+        "text": "Los femboys tambien son personas con sentimientos, no somos juguetes sexuales ni mucho menos y no valemos solamente para tener sexo.\nY si opinas lo contrario eres un asco de persona.\n#femboy #femboyespañol"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2132817012854309055",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132116977854390272/8tGTsc0f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 872,
+          "following_count": 783,
+          "like_count": 23366,
+          "listed_count": 2,
+          "media_count": 494,
+          "tweet_count": 5795
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-15T23:31:08.000Z",
+        "description": "2008 Spanish\nfinsexual/bisexual femboy :3\nI draw and make commisions \nI 🖤 hardtekk and dancing jumpstyle \nOsu!mania and GD player",
+        "id": "2122109676028334080",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132816740023185913",
+        "name": "🖤𝖘𝖙𝖆𝖙𝖎𝖈 𝖋𝖊𝖒𝖇𝖔y🖤",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2122109676028334080/1797255406",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132224236437573632/JHu9Byaa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 302,
+          "following_count": 16,
+          "like_count": 982,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 253
+        },
+        "url": "",
+        "username": "static_danshi_x",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

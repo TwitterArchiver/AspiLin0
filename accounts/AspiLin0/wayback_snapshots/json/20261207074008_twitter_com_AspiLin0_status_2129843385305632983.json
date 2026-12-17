@@ -1,0 +1,320 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2128851096927907840"
+      ],
+      "media_source_tweet_id": [
+        "2129604276184137973"
+      ]
+    },
+    "author_id": "1360161759257104384",
+    "conversation_id": "2129843385305632983",
+    "created_at": "2026-12-07T07:40:08.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T08:40:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129843385305632983"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "177101260",
+          "start": 3,
+          "username": "Rainmaker1973"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/GFCvU6Bzhq",
+          "end": 66,
+          "expanded_url": "https://x.com/Rainmaker1973/status/2129604276184137973/video/1",
+          "media_key": "13_2128851096927907840",
+          "start": 43,
+          "url": "https://t.co/GFCvU6Bzhq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129843385305632983",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2128851096927907840"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 968
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129604276184137973",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Rainmaker1973: Rude fox and poilte fox https://t.co/GFCvU6Bzhq"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 22244,
+        "height": 1920,
+        "media_key": "13_2128851096927907840",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128851096927907840/img/tjIM9lvztdmKG0w8.jpg",
+        "public_metrics": {
+          "view_count": 77615
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128851096927907840/vid/avc1/480x852/adJyETNRGHwULbZ8.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128851096927907840/vid/avc1/1080x1920/ndiRbq-uY8OdBPUk.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128851096927907840/vid/avc1/320x568/VFmGQ1LQLc9ePgtq.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128851096927907840/vid/avc1/720x1280/qdk-W4y_aSzzUBJc.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128851096927907840/pl/7tr8jDxRpzk54fp-.m3u8"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128851096927907840"
+          ],
+          "media_source_tweet_id": [
+            "2129604276184137973"
+          ]
+        },
+        "author_id": "1360161759257104384",
+        "conversation_id": "2129843385305632983",
+        "created_at": "2026-12-07T07:40:08.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T08:40:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129843385305632983"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "177101260",
+              "start": 3,
+              "username": "Rainmaker1973"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GFCvU6Bzhq",
+              "end": 66,
+              "expanded_url": "https://x.com/Rainmaker1973/status/2129604276184137973/video/1",
+              "media_key": "13_2128851096927907840",
+              "start": 43,
+              "url": "https://t.co/GFCvU6Bzhq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129843385305632983",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2128851096927907840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 968
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129604276184137973",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Rainmaker1973: Rude fox and poilte fox https://t.co/GFCvU6Bzhq"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128851096927907840"
+          ]
+        },
+        "author_id": "177101260",
+        "conversation_id": "2129604276184137973",
+        "created_at": "2026-12-06T15:50:00.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T16:50:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129604276184137973"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GFCvU6Bzhq",
+              "end": 47,
+              "expanded_url": "https://x.com/Rainmaker1973/status/2129604276184137973/video/1",
+              "media_key": "13_2128851096927907840",
+              "start": 24,
+              "url": "https://t.co/GFCvU6Bzhq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129604276184137973",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2128851096927907840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 810,
+          "impression_count": 197420,
+          "like_count": 7897,
+          "quote_count": 74,
+          "reply_count": 25,
+          "retweet_count": 968
+        },
+        "reply_settings": "everyone",
+        "text": "Rude fox and poilte fox https://t.co/GFCvU6Bzhq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2129843385305632983",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 867,
+          "following_count": 770,
+          "like_count": 23025,
+          "listed_count": 2,
+          "media_count": 483,
+          "tweet_count": 5649
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-08-11T07:13:13.000Z",
+        "description": "Engineer. Selecting and curating pictures and videos trying to awaken your sense of wonder since 2014. For business partnerships: massimo73@livecom.it.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "paypal.me/Rainmaker1973",
+                "end": 23,
+                "expanded_url": "http://paypal.me/Rainmaker1973",
+                "start": 0,
+                "url": "https://t.co/8tcqQ1z35r"
+              }
+            ]
+          }
+        },
+        "id": "177101260",
+        "is_identity_verified": false,
+        "location": "Italy, North by Northwest",
+        "most_recent_tweet_id": "2129843351457570927",
+        "name": "Massimo",
+        "pinned_tweet_id": "1738536254818443453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/177101260/1422214939",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/914888589670043654/KVvwjcWA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4439441,
+          "following_count": 184,
+          "like_count": 12227,
+          "listed_count": 17398,
+          "media_count": 284390,
+          "tweet_count": 510728
+        },
+        "url": "https://t.co/8tcqQ1z35r",
+        "username": "Rainmaker1973",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2132065077117554763",
+    "created_at": "2026-12-13T10:48:20.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T11:48:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132065077117554763"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2037665174530691072",
+          "start": 3,
+          "username": "peterlivs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132065077117554763",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3985
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131791695549288929",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @peterlivs: namoral é tão lindo quando vc acorda e alguém mandou um monte de mensagem enquanto ce dormia, tipo você realmente sente minh…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2132065077117554763",
+        "created_at": "2026-12-13T10:48:20.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T11:48:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132065077117554763"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2037665174530691072",
+              "start": 3,
+              "username": "peterlivs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132065077117554763",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3985
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131791695549288929",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @peterlivs: namoral é tão lindo quando vc acorda e alguém mandou um monte de mensagem enquanto ce dormia, tipo você realmente sente minh…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037665174530691072",
+        "conversation_id": "2131791695549288929",
+        "created_at": "2026-12-12T16:42:01.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T17:42:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131791695549288929"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131791695549288929",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 436,
+          "impression_count": 110530,
+          "like_count": 12180,
+          "quote_count": 209,
+          "reply_count": 45,
+          "retweet_count": 3985
+        },
+        "reply_settings": "everyone",
+        "text": "namoral é tão lindo quando vc acorda e alguém mandou um monte de mensagem enquanto ce dormia, tipo você realmente sente minha falta"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2132065077117554763",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 869,
+          "following_count": 780,
+          "like_count": 23269,
+          "listed_count": 2,
+          "media_count": 491,
+          "tweet_count": 5763
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-27T22:58:23.000Z",
+        "description": "past ͏mistakes ͏are ͏just ͏new ͏information.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pullman.⠀",
+                "end": 23,
+                "expanded_url": "https://pullman.xn--6ii",
+                "start": 0,
+                "url": "https://t.co/gdC7RSshTn"
+              }
+            ]
+          }
+        },
+        "id": "2037665174530691072",
+        "is_identity_verified": false,
+        "location": "tattoine.",
+        "most_recent_tweet_id": "2131918163067449354",
+        "name": "rav.",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037665174530691072/1796568348",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129588353305616384/4S1lt0cz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 201,
+          "following_count": 194,
+          "like_count": 24646,
+          "listed_count": 3,
+          "media_count": 332,
+          "tweet_count": 4833
+        },
+        "url": "https://t.co/gdC7RSshTn",
+        "username": "peterlivs",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

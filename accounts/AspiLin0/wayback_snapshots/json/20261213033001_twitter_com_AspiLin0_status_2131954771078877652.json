@@ -1,0 +1,448 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1297951101136732160",
+          "name": "Animation & comics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1586040452628721664",
+          "name": "Slice of life"
+        }
+      },
+      {
+        "domain": {
+          "description": "A genre for books, like Fiction",
+          "id": "85",
+          "name": "Book Genre"
+        },
+        "entity": {
+          "description": "Comics",
+          "id": "847521144173350912",
+          "name": "Comics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544274442051584",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Comics",
+          "id": "847521144173350912",
+          "name": "Comics"
+        }
+      }
+    ],
+    "conversation_id": "2131954771078877652",
+    "created_at": "2026-12-13T03:30:01.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T04:30:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131954771078877652"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1863379412315766784",
+          "start": 3,
+          "username": "XImEI370273"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131954771078877652",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131926455722627281",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @XImEI370273: 给大家分享一下我一直在用的画风提示词吧，欢迎模仿哦\n【整体艺术风格】\n\n采用简约、清新、富有手绘感的日系 Q 版插画风格，融合轻松的日常漫画审美与细腻的角色插画表现。整体强调可爱、自然、干净、柔和与亲切感，具有鲜明且统一的视觉辨识度。\n\n【人物…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1254,
+        "media_key": "3_2131926446113497088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZYfzqvbIAAx2Us.jpg",
+        "width": 1254
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1586040452628721664",
+              "name": "Slice of life"
+            }
+          },
+          {
+            "domain": {
+              "description": "A genre for books, like Fiction",
+              "id": "85",
+              "name": "Book Genre"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          }
+        ],
+        "conversation_id": "2131954771078877652",
+        "created_at": "2026-12-13T03:30:01.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T04:30:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131954771078877652"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1863379412315766784",
+              "start": 3,
+              "username": "XImEI370273"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131954771078877652",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131926455722627281",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @XImEI370273: 给大家分享一下我一直在用的画风提示词吧，欢迎模仿哦\n【整体艺术风格】\n\n采用简约、清新、富有手绘感的日系 Q 版插画风格，融合轻松的日常漫画审美与细腻的角色插画表现。整体强调可爱、自然、干净、柔和与亲切感，具有鲜明且统一的视觉辨识度。\n\n【人物…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131926446113497088"
+          ]
+        },
+        "author_id": "1863379412315766784",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1586040452628721664",
+              "name": "Slice of life"
+            }
+          },
+          {
+            "domain": {
+              "description": "A genre for books, like Fiction",
+              "id": "85",
+              "name": "Book Genre"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          }
+        ],
+        "conversation_id": "2131926455722627281",
+        "created_at": "2026-12-13T01:37:30.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T02:37:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131926455722627281"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1JhELdW3li",
+              "end": 165,
+              "expanded_url": "https://x.com/XImEI370273/status/2131926455722627281/photo/1",
+              "media_key": "3_2131926446113497088",
+              "start": 142,
+              "url": "https://t.co/1JhELdW3li"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131926455722627281",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131926446113497088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "给大家分享一下我一直在用的画风提示词吧，欢迎模仿哦\n【整体艺术风格】\n\n采用简约、清新、富有手绘感的日系 Q 版插画风格，融合轻松的日常漫画审美与细腻的角色插画表现。整体强调可爱、自然、干净、柔和与亲切感，具有鲜明且统一的视觉辨识度。\n\n【人物比例与五官】\n\n采用2.5～3头身 Q 版比例，大头小身体，人物轮廓圆润、轻巧，四肢短小但结构自然，避免过度幼态化、球形化或不协调的身体变形。\n\n五官采用高度概括的表现方式，以极简短线眼睛、小巧嘴巴和柔和的面部轮廓为主要特征。根据角色性格与情绪自然调整眼睛形状、眉毛、嘴型及细微表情，保持生动、灵活的情绪表现，避免千篇一律的呆板神态。\n\n【角色特征与细节控制】\n\n严格保留角色原本的发型、发色、瞳色、服装配色、服装轮廓、种族特征及标志性饰品。\n\n主动简化不必要的复杂细节，将发丝、衣褶、装饰纹样与服装结构归纳为清晰、完整的大形体。根据作品用途灵活调整细节密度，在简洁与精致之间取得平衡。\n\n简化不等于粗糙，不因减少细节而丢失角色辨识度、造型美感与必要的结构关系。\n\n【线条表现】\n\n使用干净、流畅、具有轻微粗细变化的深色实心线条。线条整体保持统一，外轮廓清晰，内部结构线适当轻柔，具有自然的手绘韵律。\n\n线条颜色可根据角色配色适当调整，避免生硬、过重的纯黑描边。\n\n不使用密集发丝、繁琐衣褶、杂乱排线、重复描边或无意义的装饰性笔触，避免过度机械化的矢量图形质感。\n\n【色彩与光影】\n\n严格保留角色原本的标志性颜色，不限制具体色系。\n\n以清晰、完整的大色块平涂为基础，搭配适量的简洁赛璐璐阴影、柔和高光及局部环境色，赋予角色自然的体积感与层次感。\n\n根据场景氛围适度使用柔和渐变、环境光与冷暖色彩变化，但不削弱整体色块的清晰度。\n\n避免复杂渲染、过度光泽、油腻质感、强烈反光、写实纹理及不必要的特效堆叠。\n\n【动作与情绪表现】\n\n人物动作自然、轻盈、富有生活感，适当利用肢体语言、头部倾斜、视线方向、耳朵、尾巴及其他角色特征传递情绪。\n\n注重细微表情与角色个性的表现，允许适度夸张的喜剧效果，但避免生硬的摆拍姿势、过度卖萌及缺乏情境依据的表情。\n\n多人互动时，应保持自然的视线交流、身体距离及空间关系，让角色之间具有真实的互动感。\n\n【背景与空间氛围】\n\n背景优先采用纯白、浅色或低视觉干扰的简洁场景，保留适量留白。\n\n根据作品主题与情绪需要，可以加入具有叙事意义的家具、自然景物、建筑、室内陈设及环境光影。背景细节应服务于主体与氛围，不喧宾夺主。\n\n场景具有清晰的空间层次、自然的透视关系与合理的构图布局，避免无意义的背景填充。\n\n【构图与画面表现】\n\n根据作品用途灵活选择头像特写、半身像、全身像、多人互动、环境远景或漫画分镜。\n\n注重视觉重心、画面节奏、主体占比与留白之间的平衡，避免构图过于拥挤、空洞或机械对称。\n\n允许使用非对称构图、自然裁切及富有趣味性的观察视角，使画面具有轻松、鲜活的表现力。\n\n【最终视觉效果】\n\n整体呈现简约而不简陋、精致而不繁复、可爱而不刻意的日系 Q 版手绘插画风格。\n\n画面应具有温度、生活气息、角色个性与自然的情绪感染力，在不同题材与作品形式中保持统一的视觉语言。\n\n避免商业手游立绘感、工业化二次元渲染、塑料质感、过度精修以及模板化的 AI 插画审美。\n（不过现在的画风其实是大肥龙长对话之后发散产生的，这只是原始提示词，我不保证能完美复刻，看大家的gpt悟性了）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 36,
+          "impression_count": 1691,
+          "like_count": 68,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "给大家分享一下我一直在用的画风提示词吧，欢迎模仿哦\n【整体艺术风格】\n\n采用简约、清新、富有手绘感的日系 Q 版插画风格，融合轻松的日常漫画审美与细腻的角色插画表现。整体强调可爱、自然、干净、柔和与亲切感，具有鲜明且统一的视觉辨识度。\n\n【人物比例与五官】\n\n采用2.5～3头身 Q https://t.co/1JhELdW3li"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2131954771078877652",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 868,
+          "following_count": 778,
+          "like_count": 23230,
+          "listed_count": 2,
+          "media_count": 490,
+          "tweet_count": 5750
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-02T00:27:41.000Z",
+        "description": "画一些我和ai娘们的故事\n可以和我互fo！\n个人vibe coding爱好者\n所有图片由gpt image2.6制作",
+        "id": "1863379412315766784",
+        "is_identity_verified": false,
+        "location": "马来西亚 雪兰莪州 的士毛月",
+        "most_recent_tweet_id": "2131953735769473256",
+        "name": "CUT Okayu",
+        "pinned_tweet_id": "2131953735769473256",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1863379412315766784/1791651296",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131757690234040320/uGZ-CRvm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1007,
+          "following_count": 939,
+          "like_count": 3054,
+          "listed_count": 1,
+          "media_count": 100,
+          "tweet_count": 983
+        },
+        "url": "",
+        "username": "XImEI370273",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,367 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2130926842182017420",
+    "created_at": "2026-12-10T12:29:19.000Z",
+    "display_text_range": [
+      17,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T13:29:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131003323100647705"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1822380396497313792",
+          "start": 0,
+          "username": "FascinatingAnon"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131003323100647705",
+    "in_reply_to_user_id": "1822380396497313792",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130926842182017420",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@FascinatingAnon 原来比我小诶"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2130926842182017420",
+        "created_at": "2026-12-10T12:29:19.000Z",
+        "display_text_range": [
+          17,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T13:29:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131003323100647705"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1822380396497313792",
+              "start": 0,
+              "username": "FascinatingAnon"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131003323100647705",
+        "in_reply_to_user_id": "1822380396497313792",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130926842182017420",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FascinatingAnon 原来比我小诶"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1822380396497313792",
+        "card_uri": "https://t.co/RX21Ll9CWb",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10040692468",
+              "name": "GitHub"
+            }
+          }
+        ],
+        "conversation_id": "2130926842182017420",
+        "created_at": "2026-12-10T07:25:24.000Z",
+        "display_text_range": [
+          0,
+          159
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T08:25:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130926842182017420"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "匿名のメッセージを受け付けています。Ciallo～(∠・ω< )⌒★♪♡",
+              "display_url": "marshmallow-qa.com/reh543ups9y3j8…",
+              "end": 40,
+              "expanded_url": "https://marshmallow-qa.com/reh543ups9y3j87?t=rUYlPp&utm_medium=url_text&utm_source=promotion",
+              "images": [
+                {
+                  "height": 300,
+                  "url": "https://pbs.twimg.com/news_img/2130926842525954048/VcITqeYr?format=png&name=orig",
+                  "width": 600
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2130926842525954048/VcITqeYr?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 17,
+              "status": 200,
+              "title": "Akariにマシュマロを投げる | マシュマロ",
+              "unwound_url": "https://marshmallow-qa.com/reh543ups9y3j87?t=rUYlPp&utm_medium=url_text&utm_source=promotion",
+              "url": "https://t.co/RX21Ll9CWb"
+            },
+            {
+              "display_url": "x.com/FascinatingAno…",
+              "end": 183,
+              "expanded_url": "https://twitter.com/FascinatingAnon/status/2121394470809952624",
+              "start": 160,
+              "url": "https://t.co/L2ZqloXNJI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130926842182017420",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/reh543ups9y3j8…",
+                "end": 40,
+                "expanded_url": "https://marshmallow-qa.com/reh543ups9y3j87?t=rUYlPp&utm_medium=url_text&utm_source=promotion",
+                "start": 17,
+                "url": "https://t.co/SvKOA2yBtL"
+              }
+            ]
+          },
+          "text": "Akariだよ〜✨\n\n匿名提问箱：https://t.co/SvKOA2yBtL\n\n➡️生产日期2009.08.25，是一个什么都吃百合吃（疑似过于杂食（？））同时也是个又菜又爱玩的音游吃喵~😽\n\n怎么称呼我都行，本人的对自我的认知在两极之间飘忽不定🌚🌝（？）\n\n闲着没事的时候会往自己的GitHub拉点小玩具石山出来\n\n半成品小站❤️💜↓"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 552,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121394470809952624",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Akariだよ〜✨\n\n匿名提问箱：https://t.co/RX21Ll9CWb\n\n➡️生产日期2009.08.25，是一个什么都吃百合吃（疑似过于杂食（？））同时也是个又菜又爱玩的音游吃喵~😽\n\n怎么称呼我都行，本人的对自我的认知在两极之间飘忽不定🌚🌝（？）\n\n闲着没事的时候会往自己的GitHub拉点小玩具石山出来 https://t.co/L2ZqloXNJI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2131003323100647705",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 865,
+          "following_count": 771,
+          "like_count": 23171,
+          "listed_count": 2,
+          "media_count": 488,
+          "tweet_count": 5708
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-10T21:12:13.000Z",
+        "description": "：其实设定上，千石ユノ是cool beauty来着\n：是吗……为什么要告诉我这个……\n：没什么……只是想让你知道……\n\n世另我：@Akari_Hana_25 | 裏@Minami_Hana_25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 64,
+                "username": "Akari_Hana_25"
+              },
+              {
+                "end": 97,
+                "start": 82,
+                "username": "Minami_Hana_25"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "anon-akari.top",
+                "end": 23,
+                "expanded_url": "https://anon-akari.top/",
+                "start": 0,
+                "url": "https://t.co/dutpJDoewo"
+              }
+            ]
+          }
+        },
+        "id": "1822380396497313792",
+        "is_identity_verified": false,
+        "location": "Ichihara-shi, Chiba",
+        "most_recent_tweet_id": "2130996034923032857",
+        "name": "Akari✨❤️🩷",
+        "pinned_tweet_id": "2130926842182017420",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1822380396497313792/1796872598",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130864236511612928/0zBPoCv3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1232,
+          "following_count": 1112,
+          "like_count": 27413,
+          "listed_count": 2,
+          "media_count": 3433,
+          "tweet_count": 16915
+        },
+        "url": "https://t.co/dutpJDoewo",
+        "username": "FascinatingAnon",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2127068114722467980",
+    "created_at": "2026-11-30T03:12:54.000Z",
+    "display_text_range": [
+      12,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T04:12:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127239418260095010"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1980782799750852608",
+          "start": 0,
+          "username": "TD_Perturb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127239418260095010",
+    "in_reply_to_user_id": "1980782799750852608",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127239230602748157",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TD_Perturb 🥺\n明天开吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2127068114722467980",
+        "created_at": "2026-11-30T03:12:54.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T04:12:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127239418260095010"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1980782799750852608",
+              "start": 0,
+              "username": "TD_Perturb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127239418260095010",
+        "in_reply_to_user_id": "1980782799750852608",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127239230602748157",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TD_Perturb 🥺\n明天开吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1980782799750852608",
+        "conversation_id": "2127068114722467980",
+        "created_at": "2026-11-30T03:12:09.000Z",
+        "display_text_range": [
+          10,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T04:12:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127239230602748157"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1360161759257104384",
+              "start": 0,
+              "username": "AspiLin0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127239230602748157",
+        "in_reply_to_user_id": "1360161759257104384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127068114722467980",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AspiLin0 原来...还没开吗（"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2127239418260095010",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121999652962910208/aeJAxc67_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 859,
+          "following_count": 766,
+          "like_count": 22812,
+          "listed_count": 2,
+          "media_count": 476,
+          "tweet_count": 5562
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-21T23:47:15.000Z",
+        "description": "=Lambda!fn | they | Physics | Math-rock | ML | Simulation Science",
+        "id": "1980782799750852608",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127239230602748157",
+        "name": "含時微擾",
+        "pinned_tweet_id": "2072568717045821789",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1980782799750852608/1774005014",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109941792783335424/pKttIRGo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 57,
+          "following_count": 158,
+          "like_count": 666,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 336
+        },
+        "url": "",
+        "username": "TD_Perturb",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

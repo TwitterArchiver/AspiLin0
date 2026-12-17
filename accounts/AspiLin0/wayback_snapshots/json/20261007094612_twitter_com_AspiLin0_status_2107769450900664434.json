@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107765591134375936"
+      ],
+      "media_source_tweet_id": [
+        "2107765602718978540"
+      ]
+    },
+    "author_id": "1360161759257104384",
+    "conversation_id": "2107769450900664434",
+    "created_at": "2026-10-07T09:46:12.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T10:46:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107769450900664434"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1643785305533874177",
+          "start": 3,
+          "username": "MeraK_Rinchi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/L2ipc3Dq6k",
+          "end": 54,
+          "expanded_url": "https://x.com/MeraK_Rinchi/status/2107765602718978540/photo/1",
+          "media_key": "3_2107765591134375936",
+          "start": 31,
+          "url": "https://t.co/L2ipc3Dq6k"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107769450900664434",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107765591134375936"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107765602718978540",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MeraK_Rinchi: 建了一个小群欢迎来玩喵🥰 https://t.co/L2ipc3Dq6k"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2107765591134375936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUBJo0FbEAAZjYq.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107765591134375936"
+          ],
+          "media_source_tweet_id": [
+            "2107765602718978540"
+          ]
+        },
+        "author_id": "1360161759257104384",
+        "conversation_id": "2107769450900664434",
+        "created_at": "2026-10-07T09:46:12.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T10:46:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107769450900664434"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1643785305533874177",
+              "start": 3,
+              "username": "MeraK_Rinchi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/L2ipc3Dq6k",
+              "end": 54,
+              "expanded_url": "https://x.com/MeraK_Rinchi/status/2107765602718978540/photo/1",
+              "media_key": "3_2107765591134375936",
+              "start": 31,
+              "url": "https://t.co/L2ipc3Dq6k"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107769450900664434",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107765591134375936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107765602718978540",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MeraK_Rinchi: 建了一个小群欢迎来玩喵🥰 https://t.co/L2ipc3Dq6k"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107765591134375936"
+          ]
+        },
+        "author_id": "1643785305533874177",
+        "conversation_id": "2107765602718978540",
+        "created_at": "2026-10-07T09:30:54.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T10:30:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107765602718978540"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/L2ipc3Dq6k",
+              "end": 36,
+              "expanded_url": "https://x.com/MeraK_Rinchi/status/2107765602718978540/photo/1",
+              "media_key": "3_2107765591134375936",
+              "start": 13,
+              "url": "https://t.co/L2ipc3Dq6k"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107765602718978540",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107765591134375936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 28,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "建了一个小群欢迎来玩喵🥰 https://t.co/L2ipc3Dq6k"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "暂空",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2107769450900664434",
+        "name": "阿司匹林片也是阿片",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101336352034074624/7MKOrvdk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 863,
+          "following_count": 771,
+          "like_count": 22550,
+          "listed_count": 2,
+          "media_count": 464,
+          "tweet_count": 5443
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-06T01:19:01.000Z",
+        "description": "旧名凛柒 ——「望む結末へと伸ばした両手」\n永远的Ashley：@hmj404；巫女sama：@se_hui33649；\n好哥哥：@Matsuki_Shr1veL；可爱妹妹：@AspiLin0；\n结结喵：@Margarette63331；逃生舱：@Hoshi_MeraK",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 39,
+                "start": 32,
+                "username": "hmj404"
+              },
+              {
+                "end": 59,
+                "start": 47,
+                "username": "se_hui33649"
+              },
+              {
+                "end": 81,
+                "start": 65,
+                "username": "Matsuki_Shr1veL"
+              },
+              {
+                "end": 96,
+                "start": 87,
+                "username": "AspiLin0"
+              },
+              {
+                "end": 118,
+                "start": 102,
+                "username": "Margarette63331"
+              },
+              {
+                "end": 135,
+                "start": 123,
+                "username": "Hoshi_MeraK"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/merak_rinchi",
+                "end": 23,
+                "expanded_url": "https://t.me/merak_rinchi",
+                "start": 0,
+                "url": "https://t.co/CZavt5g21n"
+              }
+            ]
+          }
+        },
+        "id": "1643785305533874177",
+        "is_identity_verified": false,
+        "location": "Tokyo-to, Japan",
+        "most_recent_tweet_id": "2107765602718978540",
+        "name": "༺空川🎇陸🎆༻",
+        "pinned_tweet_id": "2107765602718978540",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1643785305533874177/1765846893",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106390685528272896/uPuywieS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 316,
+          "following_count": 423,
+          "like_count": 29264,
+          "listed_count": 1,
+          "media_count": 342,
+          "tweet_count": 2544
+        },
+        "url": "https://t.co/CZavt5g21n",
+        "username": "MeraK_Rinchi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

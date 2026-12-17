@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2131049541558267961",
+    "created_at": "2026-12-10T15:50:45.000Z",
+    "display_text_range": [
+      15,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T16:50:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131054017363022083"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1950373762643480581",
+          "start": 0,
+          "username": "Kittykitty045"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131054017363022083",
+    "in_reply_to_user_id": "1950373762643480581",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131049541558267961",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kittykitty045 我复习就纯拟合历年卷（x\n丢给ai然后让它对照课本划知识点，在参考书里选题&gt;&lt;"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2131049536751616000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZMCQ0zXQAAPYg8.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2131049541558267961",
+        "created_at": "2026-12-10T15:50:45.000Z",
+        "display_text_range": [
+          15,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T16:50:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131054017363022083"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1950373762643480581",
+              "start": 0,
+              "username": "Kittykitty045"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131054017363022083",
+        "in_reply_to_user_id": "1950373762643480581",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131049541558267961",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kittykitty045 我复习就纯拟合历年卷（x\n丢给ai然后让它对照课本划知识点，在参考书里选题&gt;&lt;"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131049536751616000"
+          ]
+        },
+        "author_id": "1950373762643480581",
+        "conversation_id": "2131049541558267961",
+        "created_at": "2026-12-10T15:32:58.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T16:32:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131049541558267961"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EtIO4zx8mX",
+              "end": 46,
+              "expanded_url": "https://x.com/Kittykitty045/status/2131049541558267961/photo/1",
+              "media_key": "3_2131049536751616000",
+              "start": 23,
+              "url": "https://t.co/EtIO4zx8mX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131049541558267961",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131049536751616000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 61,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "发现自己复习就是在人工小模型蒸馏硅基大模型（ https://t.co/EtIO4zx8mX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2131054017363022083",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 868,
+          "following_count": 773,
+          "like_count": 23190,
+          "listed_count": 2,
+          "media_count": 489,
+          "tweet_count": 5721
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-30T01:52:08.000Z",
+        "description": "🍥| Machine Learning, Optimisation, Reinforcement Learning, Deep Learning | Mathematics |",
+        "id": "1950373762643480581",
+        "is_identity_verified": false,
+        "location": "Scotland ",
+        "most_recent_tweet_id": "2131053897401942214",
+        "name": "KittiKitti🍥",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105778088432836608/JGkVB4tU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 546,
+          "following_count": 1690,
+          "like_count": 15945,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 326
+        },
+        "url": "",
+        "username": "Kittykitty045",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

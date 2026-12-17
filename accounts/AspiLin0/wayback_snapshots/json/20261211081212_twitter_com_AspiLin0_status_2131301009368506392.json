@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2131258311370809793",
+    "created_at": "2026-12-11T08:12:12.000Z",
+    "display_text_range": [
+      16,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T09:12:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131301009368506392"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2004111445873815552",
+          "start": 0,
+          "username": "chun_wang35417"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131301009368506392",
+    "in_reply_to_user_id": "2004111445873815552",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131258311370809793",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chun_wang35417 法律会包含主观内容以及一些依赖法官解释的模糊内容（？\n不理解怎么形式化"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2131258311370809793",
+        "created_at": "2026-12-11T08:12:12.000Z",
+        "display_text_range": [
+          16,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T09:12:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131301009368506392"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2004111445873815552",
+              "start": 0,
+              "username": "chun_wang35417"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131301009368506392",
+        "in_reply_to_user_id": "2004111445873815552",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131258311370809793",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chun_wang35417 法律会包含主观内容以及一些依赖法官解释的模糊内容（？\n不理解怎么形式化"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2004111445873815552",
+        "conversation_id": "2131258311370809793",
+        "created_at": "2026-12-11T05:22:32.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T06:22:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131258311370809793"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131258311370809793",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "今天刷到一个帖子：有人要用 Lean 形式化整个法律体系\n\n用 Lean 形式化法律？我说这不是疯了吗？这比用 MySQL 管理婚姻还勇啊😂\n\n但凡写过一行 Lean 的人都懂这玩意儿要精确到什么程度——少一个括号，它骂你的方式比你的甲方还专业。\n你让 Lean 读《民法典》？它看到\"公序良俗\"四个字的第一秒就会罢工：unknown identifier '公序良俗'\n\n你以为这是玩笑，其实这是本质，法律的核心是什么？是\"情节严重\"、\"合理注意\"、\"酌情处理\"，是每个字都认识、连起来能让十个法官吵三天的艺术。而 Lean 的核心是：一就是一，二就是二，连 sorry 都得交代清楚为什么 sorry\n\n一个把模糊当美德，一个把模糊当 bug。你让它们联姻，证婚人得先请个 type checker\n\n没写过 Lean 的人有个共同幻觉：觉得形式化就是\"翻译\"。写过的人都知道，形式化是逼你把每条隐含假设挖出来证明。而法律之所以是法律，恰恰因为它的隐含假设永远挖不完——它要的从来不是封闭世界假设，它要的是在开放世界里讲道理\n\n所以Lean 形式化数学是真香\nLean 形式化法律是真的💩"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 498,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天刷到一个帖子：有人要用 Lean 形式化整个法律体系\n\n用 Lean 形式化法律？我说这不是疯了吗？这比用 MySQL 管理婚姻还勇啊😂\n\n但凡写过一行 Lean 的人都懂这玩意儿要精确到什么程度——少一个括号，它骂你的方式比你的甲方还专业。\n你让 Lean"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2131301009368506392",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 868,
+          "following_count": 775,
+          "like_count": 23221,
+          "listed_count": 2,
+          "media_count": 489,
+          "tweet_count": 5735
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-25T08:46:25.000Z",
+        "description": "CS大三学生，网易有道Agent开发实习生，个人300+Star Agent开源项目：https://t.co/gq6p4TDBkB，Codex、Hermes副业大挑战进行中（进度：3.2k/10k）关注标普、纳指，坚持复利，分享关于AI所探索到的一切。",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "github.com/OWWZO/cute-age…",
+                "end": 66,
+                "expanded_url": "https://github.com/OWWZO/cute-agent",
+                "start": 43,
+                "url": "https://t.co/gq6p4TDBkB"
+              }
+            ]
+          }
+        },
+        "id": "2004111445873815552",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131288743789396167",
+        "name": "王纯纯",
+        "pinned_tweet_id": "2127739360837836842",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2004111445873815552/1796042482",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004111478220365824/nD1mFqR2_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3824,
+          "following_count": 3508,
+          "like_count": 5730,
+          "listed_count": 1,
+          "media_count": 175,
+          "tweet_count": 12473
+        },
+        "url": "",
+        "username": "chun_wang35417",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

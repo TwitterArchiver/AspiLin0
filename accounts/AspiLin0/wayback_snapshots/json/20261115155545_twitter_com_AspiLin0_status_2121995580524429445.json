@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2121995580524429445",
+    "created_at": "2026-11-15T15:55:45.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T16:55:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121995580524429445"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2001720933388800000",
+          "start": 3,
+          "username": "pmshn9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121995580524429445",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12633
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121319086735097934",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @pmshn9: 喜欢上人对我来说算自残"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2121995580524429445",
+        "created_at": "2026-11-15T15:55:45.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T16:55:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121995580524429445"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2001720933388800000",
+              "start": 3,
+              "username": "pmshn9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121995580524429445",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12633
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121319086735097934",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @pmshn9: 喜欢上人对我来说算自残"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2001720933388800000",
+        "conversation_id": "2121319086735097934",
+        "created_at": "2026-11-13T19:07:37.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T20:07:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121319086735097934"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121319086735097934",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2130,
+          "impression_count": 967062,
+          "like_count": 43096,
+          "quote_count": 377,
+          "reply_count": 164,
+          "retweet_count": 12633
+        },
+        "reply_settings": "everyone",
+        "text": "喜欢上人对我来说算自残"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "暂空",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2121995580524429445",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101336352034074624/7MKOrvdk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 866,
+          "following_count": 769,
+          "like_count": 22651,
+          "listed_count": 2,
+          "media_count": 472,
+          "tweet_count": 5492
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-18T18:27:42.000Z",
+        "description": "妻@Gshyovo\n心无挂碍红尘快马",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 9,
+                "start": 1,
+                "username": "Gshyovo"
+              }
+            ]
+          }
+        },
+        "id": "2001720933388800000",
+        "is_identity_verified": false,
+        "location": "床上",
+        "most_recent_tweet_id": "2121319086735097934",
+        "name": "厌",
+        "pinned_tweet_id": "2108440532670136528",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2001720933388800000/1794672541",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099041948908793856/v510qg8G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1401,
+          "following_count": 182,
+          "like_count": 5427,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 705
+        },
+        "url": "",
+        "username": "pmshn9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

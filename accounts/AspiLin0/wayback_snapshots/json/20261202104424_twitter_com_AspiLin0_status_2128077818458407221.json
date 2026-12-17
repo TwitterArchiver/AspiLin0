@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2128077818458407221",
+    "created_at": "2026-12-02T10:44:24.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T11:44:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128077818458407221"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1801504752968339456",
+          "start": 3,
+          "username": "cs_yamabuki"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/zR",
+          "end": 139,
+          "start": 124,
+          "url": "https://t.co/zR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128077818458407221",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127995112047476944",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @cs_yamabuki: 我不该相信大人…现在相册qq微信清空…宿舍所有女性相关物品（包括药）被拿走（手办也拿是何意味）…我不再相信口是心非的大人了…口口声声说的接受换来这个结果…辅导员都想帮我骂他们…生活费大部分被拿走了…我要怎么面对… https://t.co/zR…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1094,
+        "media_key": "3_2127994837945458688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYgoB8-aoAABl1h.jpg",
+        "width": 874
+      },
+      {
+        "height": 1976,
+        "media_key": "3_2127994837953822720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYgoB9AaQAAND7I.jpg",
+        "width": 845
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2128077818458407221",
+        "created_at": "2026-12-02T10:44:24.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T11:44:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128077818458407221"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1801504752968339456",
+              "start": 3,
+              "username": "cs_yamabuki"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/zR",
+              "end": 139,
+              "start": 124,
+              "url": "https://t.co/zR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128077818458407221",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127995112047476944",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @cs_yamabuki: 我不该相信大人…现在相册qq微信清空…宿舍所有女性相关物品（包括药）被拿走（手办也拿是何意味）…我不再相信口是心非的大人了…口口声声说的接受换来这个结果…辅导员都想帮我骂他们…生活费大部分被拿走了…我要怎么面对… https://t.co/zR…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127994837945458688",
+            "3_2127994837953822720"
+          ]
+        },
+        "author_id": "1801504752968339456",
+        "conversation_id": "2127995112047476944",
+        "created_at": "2026-12-02T05:15:45.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T06:14:42.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127994846195728761",
+          "2127995112047476944"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zRhAFLY6Hi",
+              "end": 130,
+              "expanded_url": "https://x.com/cs_yamabuki/status/2127995112047476944/photo/1",
+              "media_key": "3_2127994837945458688",
+              "start": 107,
+              "url": "https://t.co/zRhAFLY6Hi"
+            },
+            {
+              "display_url": "pic.x.com/zRhAFLY6Hi",
+              "end": 130,
+              "expanded_url": "https://x.com/cs_yamabuki/status/2127995112047476944/photo/2",
+              "media_key": "3_2127994837953822720",
+              "start": 107,
+              "url": "https://t.co/zRhAFLY6Hi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127995112047476944",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127994837945458688"
+          },
+          {
+            "media_key": "3_2127994837953822720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 33,
+          "impression_count": 17730,
+          "like_count": 278,
+          "quote_count": 4,
+          "reply_count": 64,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "我不该相信大人…现在相册qq微信清空…宿舍所有女性相关物品（包括药）被拿走（手办也拿是何意味）…我不再相信口是心非的大人了…口口声声说的接受换来这个结果…辅导员都想帮我骂他们…生活费大部分被拿走了…我要怎么面对… https://t.co/zRhAFLY6Hi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2128077818458407221",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121999652962910208/aeJAxc67_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 861,
+          "following_count": 767,
+          "like_count": 22868,
+          "listed_count": 2,
+          "media_count": 478,
+          "tweet_count": 5588
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-14T06:39:51.000Z",
+        "description": "06 mtf | ZJU-CS(SE) 在读| infj\nArchlinux | VLM model | OS\nhrt since 2026.7.23 | 🍥 | 🏳️‍⚧️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "shanchui.cc",
+                "end": 23,
+                "expanded_url": "https://shanchui.cc",
+                "start": 0,
+                "url": "https://t.co/Oa05J9JibI"
+              }
+            ]
+          }
+        },
+        "id": "1801504752968339456",
+        "is_identity_verified": false,
+        "location": "Hangzhou,Zhejiang",
+        "most_recent_tweet_id": "2128046409660391533",
+        "name": "yamabuki 山吹",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801504752968339456/1784965752",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116904912118562816/ysk423vy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 840,
+          "following_count": 670,
+          "like_count": 389,
+          "listed_count": 1,
+          "media_count": 79,
+          "tweet_count": 644
+        },
+        "url": "https://t.co/Oa05J9JibI",
+        "username": "cs_yamabuki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

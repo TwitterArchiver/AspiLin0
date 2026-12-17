@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2132489483241083169",
+    "created_at": "2026-12-14T14:54:47.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T15:54:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132489483241083169"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1359382729645649924",
+          "start": 3,
+          "username": "starSpring_0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132489483241083169",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132479245582762229",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @starSpring_0: 有些小孩靠互联网硬撑赖着不死，早该管管了！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2132489483241083169",
+        "created_at": "2026-12-14T14:54:47.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T15:54:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132489483241083169"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1359382729645649924",
+              "start": 3,
+              "username": "starSpring_0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132489483241083169",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132479245582762229",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @starSpring_0: 有些小孩靠互联网硬撑赖着不死，早该管管了！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1359382729645649924",
+        "conversation_id": "2132479245582762229",
+        "created_at": "2026-12-14T14:14:06.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T15:14:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132479245582762229"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/10lystra/statu…",
+              "end": 45,
+              "expanded_url": "https://twitter.com/10lystra/status/2132270388419936635",
+              "start": 22,
+              "url": "https://t.co/jhPsJjOk9p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132479245582762229",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132270388419936635",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "有些小孩靠互联网硬撑赖着不死，早该管管了！ https://t.co/jhPsJjOk9p"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2132489483241083169",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132116977854390272/8tGTsc0f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 873,
+          "following_count": 783,
+          "like_count": 23334,
+          "listed_count": 2,
+          "media_count": 493,
+          "tweet_count": 5783
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-10T06:04:47.000Z",
+        "description": "游走于世界各地的温柔狐狸\n狐狸会吃掉小猫咪吗\nhrt26.4.4\n大概平时会研究一下polymarket之类的",
+        "id": "1359382729645649924",
+        "is_identity_verified": false,
+        "location": "狐狸国",
+        "most_recent_tweet_id": "2132486110127214812",
+        "name": "莫莫🏳️‍⚧️",
+        "pinned_tweet_id": "2030173745415922131",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1359382729645649924/1772817549",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127566227430154240/uhCacmfR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 68,
+          "following_count": 69,
+          "like_count": 656,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 111
+        },
+        "url": "",
+        "username": "starSpring_0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

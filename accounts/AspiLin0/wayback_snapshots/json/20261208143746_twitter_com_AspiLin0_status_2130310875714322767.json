@@ -1,0 +1,501 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129904925622820864"
+      ],
+      "media_source_tweet_id": [
+        "2129904934439235893"
+      ]
+    },
+    "author_id": "1360161759257104384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1395474411180892160",
+          "name": "Google brand conversation"
+        }
+      }
+    ],
+    "conversation_id": "2130310875714322767",
+    "created_at": "2026-12-08T14:37:46.000Z",
+    "display_text_range": [
+      0,
+      118
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T15:37:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130310875714322767"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1836041585475346432",
+          "start": 3,
+          "username": "LolingVerse"
+        }
+      ],
+      "urls": [
+        {
+          "description": "TwitterArchiver has 592 repositories available. Follow their code on GitHub.",
+          "display_url": "github.com/TwitterArchiver",
+          "end": 94,
+          "expanded_url": "https://github.com/TwitterArchiver",
+          "images": [
+            {
+              "height": 280,
+              "url": "https://pbs.twimg.com/news_img/2129904156320350208/isBXkAsd?format=png&name=orig",
+              "width": 280
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2129904156320350208/isBXkAsd?format=png&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 71,
+          "status": 200,
+          "title": "TwitterArchiver",
+          "unwound_url": "https://github.com/TwitterArchiver",
+          "url": "https://t.co/4GD8p3ocN2"
+        },
+        {
+          "display_url": "pic.x.com/w8AYAZt2F4",
+          "end": 118,
+          "expanded_url": "https://x.com/LolingVerse/status/2129904934439235893/photo/1",
+          "media_key": "3_2129904925622820864",
+          "start": 95,
+          "url": "https://t.co/w8AYAZt2F4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130310875714322767",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2129904925622820864"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 14
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129904934439235893",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LolingVerse: 感谢 Google Colab，拿它把第一个简中药娘模型炼出来了。\n\n底模是 Qwen4 35B，药娘来自 https://t.co/4GD8p3ocN2 https://t.co/w8AYAZt2F4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 396,
+        "media_key": "3_2129904925622820864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY7xPsEaYAAeae4.jpg",
+        "width": 823
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129904925622820864"
+          ],
+          "media_source_tweet_id": [
+            "2129904934439235893"
+          ]
+        },
+        "author_id": "1360161759257104384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          }
+        ],
+        "conversation_id": "2130310875714322767",
+        "created_at": "2026-12-08T14:37:46.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T15:37:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130310875714322767"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1836041585475346432",
+              "start": 3,
+              "username": "LolingVerse"
+            }
+          ],
+          "urls": [
+            {
+              "description": "TwitterArchiver has 592 repositories available. Follow their code on GitHub.",
+              "display_url": "github.com/TwitterArchiver",
+              "end": 94,
+              "expanded_url": "https://github.com/TwitterArchiver",
+              "images": [
+                {
+                  "height": 280,
+                  "url": "https://pbs.twimg.com/news_img/2129904156320350208/isBXkAsd?format=png&name=orig",
+                  "width": 280
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2129904156320350208/isBXkAsd?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 71,
+              "status": 200,
+              "title": "TwitterArchiver",
+              "unwound_url": "https://github.com/TwitterArchiver",
+              "url": "https://t.co/4GD8p3ocN2"
+            },
+            {
+              "display_url": "pic.x.com/w8AYAZt2F4",
+              "end": 118,
+              "expanded_url": "https://x.com/LolingVerse/status/2129904934439235893/photo/1",
+              "media_key": "3_2129904925622820864",
+              "start": 95,
+              "url": "https://t.co/w8AYAZt2F4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130310875714322767",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129904925622820864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129904934439235893",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LolingVerse: 感谢 Google Colab，拿它把第一个简中药娘模型炼出来了。\n\n底模是 Qwen4 35B，药娘来自 https://t.co/4GD8p3ocN2 https://t.co/w8AYAZt2F4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129904925622820864"
+          ]
+        },
+        "author_id": "1836041585475346432",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          }
+        ],
+        "conversation_id": "2129904934439235893",
+        "created_at": "2026-12-07T11:44:42.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T12:44:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129904934439235893"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "TwitterArchiver has 592 repositories available. Follow their code on GitHub.",
+              "display_url": "github.com/TwitterArchiver",
+              "end": 77,
+              "expanded_url": "https://github.com/TwitterArchiver",
+              "images": [
+                {
+                  "height": 280,
+                  "url": "https://pbs.twimg.com/news_img/2129904156320350208/isBXkAsd?format=png&name=orig",
+                  "width": 280
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2129904156320350208/isBXkAsd?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 54,
+              "status": 200,
+              "title": "TwitterArchiver",
+              "unwound_url": "https://github.com/TwitterArchiver",
+              "url": "https://t.co/4GD8p3ocN2"
+            },
+            {
+              "display_url": "pic.x.com/w8AYAZt2F4",
+              "end": 101,
+              "expanded_url": "https://x.com/LolingVerse/status/2129904934439235893/photo/1",
+              "media_key": "3_2129904925622820864",
+              "start": 78,
+              "url": "https://t.co/w8AYAZt2F4"
+            },
+            {
+              "display_url": "x.com/Tre_moko/statu…",
+              "end": 125,
+              "expanded_url": "https://twitter.com/Tre_moko/status/2129768643605274739",
+              "start": 102,
+              "url": "https://t.co/dSNqz1XPDJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129904934439235893",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129904925622820864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 162,
+          "impression_count": 38226,
+          "like_count": 427,
+          "quote_count": 9,
+          "reply_count": 28,
+          "retweet_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129768643605274739",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "感谢 Google Colab，拿它把第一个简中药娘模型炼出来了。\n\n底模是 Qwen4 35B，药娘来自 https://t.co/4GD8p3ocN2 https://t.co/w8AYAZt2F4 https://t.co/dSNqz1XPDJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2130310875714322767",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 863,
+          "following_count": 770,
+          "like_count": 23076,
+          "listed_count": 2,
+          "media_count": 485,
+          "tweet_count": 5671
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-17T13:57:02.000Z",
+        "description": "唔，哈~~~！！\n可爱赞美者，世界探索者 | \n153cm | 没诗硬吟  | Fox | Wife @YuukiReina2023 | 逃生舱 @LolinAchiv\n：https://t.co/dPyJDXZ7FT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 51,
+                "username": "YuukiReina2023"
+              },
+              {
+                "end": 84,
+                "start": 73,
+                "username": "LolinAchiv"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/lolinverse",
+                "end": 109,
+                "expanded_url": "http://t.me/lolinverse",
+                "start": 86,
+                "url": "https://t.co/dPyJDXZ7FT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.kawaiis.in",
+                "end": 23,
+                "expanded_url": "https://blog.kawaiis.in",
+                "start": 0,
+                "url": "https://t.co/SvAsHpmNmC"
+              }
+            ]
+          }
+        },
+        "id": "1836041585475346432",
+        "is_identity_verified": false,
+        "location": "可爱屋 - 鲨鱼🍥",
+        "most_recent_tweet_id": "2130309068539748660",
+        "name": "洛铃🦊Magic Caster",
+        "pinned_tweet_id": "2078233496938832352",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1836041585475346432/1743350516",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126959591280062464/s5jX5-4v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 802,
+          "following_count": 176,
+          "like_count": 42585,
+          "listed_count": 3,
+          "media_count": 927,
+          "tweet_count": 8460
+        },
+        "url": "https://t.co/SvAsHpmNmC",
+        "username": "LolingVerse",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

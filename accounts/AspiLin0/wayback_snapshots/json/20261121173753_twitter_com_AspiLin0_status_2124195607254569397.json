@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2124195607254569397",
+    "created_at": "2026-11-21T17:37:53.000Z",
+    "display_text_range": [
+      0,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T18:37:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124195607254569397"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/gntalktalk/sta…",
+          "end": 43,
+          "expanded_url": "https://twitter.com/gntalktalk/status/2123950833851388044",
+          "start": 20,
+          "url": "https://t.co/65HklhZvzd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124195607254569397",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123950833851388044",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "依旧跳出世界的框架聊世界\nboring https://t.co/65HklhZvzd"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2124195607254569397",
+        "created_at": "2026-11-21T17:37:53.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T18:37:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124195607254569397"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/gntalktalk/sta…",
+              "end": 43,
+              "expanded_url": "https://twitter.com/gntalktalk/status/2123950833851388044",
+              "start": 20,
+              "url": "https://t.co/65HklhZvzd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124195607254569397",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123950833851388044",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "依旧跳出世界的框架聊世界\nboring https://t.co/65HklhZvzd"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "235199184",
+        "conversation_id": "2123950833851388044",
+        "created_at": "2026-11-21T01:25:14.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T02:25:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123950833851388044"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/rickawsb/statu…",
+              "end": 127,
+              "expanded_url": "https://twitter.com/rickawsb/status/2123936418297000379",
+              "start": 104,
+              "url": "https://t.co/UbDyMvI5Zc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123950833851388044",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "牛津大学哲学家尼克·博斯特罗姆（Nick Bostrom）曾提出著名的“模拟论证”：如果一个高级文明有能力模拟包含数十亿意识的宇宙，且他们愿意运行大量模拟，那么我们大概率就活在模拟之中。\n\n在P不等于 NP 的世界里，精确模拟多体量子交互、蛋白质折叠或复杂社会演化需要天文数字般的算力，这限制了虚拟宇宙的数量。但若 P = NP，海量组合优化与状态搜索的算力开销骤降，高级文明只需极低的硬件代价就能批量生成并运行亿万个高保真度的“祖先模拟”。当“虚拟宇宙”的数量以亿万倍碾压“唯一的物理母宇宙”时，从概率论上讲，我们身处虚拟世界的几率就趋近于100%。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 806,
+          "impression_count": 331103,
+          "like_count": 1561,
+          "quote_count": 39,
+          "reply_count": 57,
+          "retweet_count": 179
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123936418297000379",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "牛津大学哲学家尼克·博斯特罗姆（Nick Bostrom）曾提出著名的“模拟论证”：如果一个高级文明有能力模拟包含数十亿意识的宇宙，且他们愿意运行大量模拟，那么我们大概率就活在模拟之中。\n\n在P不等于 NP https://t.co/UbDyMvI5Zc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2124195607254569397",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121999652962910208/aeJAxc67_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 858,
+          "following_count": 765,
+          "like_count": 22686,
+          "listed_count": 2,
+          "media_count": 472,
+          "tweet_count": 5509
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-01-07T16:10:54.000Z",
+        "description": "提示词咒语工程师，神经网络病患者，ai硅基带路党",
+        "id": "235199184",
+        "is_identity_verified": true,
+        "location": "everywhere",
+        "most_recent_tweet_id": "2124022470068035850",
+        "name": "夜谈",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1613594672970231811/4WkEotms_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4617,
+          "following_count": 1840,
+          "like_count": 948,
+          "listed_count": 82,
+          "media_count": 205,
+          "tweet_count": 824
+        },
+        "url": "",
+        "username": "gntalktalk",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

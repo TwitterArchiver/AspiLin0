@@ -1,0 +1,346 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127423822475468800"
+      ],
+      "media_source_tweet_id": [
+        "2127423830192955610"
+      ]
+    },
+    "author_id": "1360161759257104384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2127553326174666864",
+    "created_at": "2026-12-01T00:00:15.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T01:00:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127553326174666864"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1410093182176530437",
+          "start": 3,
+          "username": "CoolJX4"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/DrzopoPXvu",
+          "end": 48,
+          "expanded_url": "https://x.com/CoolJX4/status/2127423830192955610/photo/1",
+          "media_key": "3_2127423822475468800",
+          "start": 25,
+          "url": "https://t.co/DrzopoPXvu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127553326174666864",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127423822475468800"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127423830192955610",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @CoolJX4: 這種頭像的傻子怎麼追？ https://t.co/DrzopoPXvu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1212,
+        "media_key": "3_2127423822475468800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYYgselaoAAdq91.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127423822475468800"
+          ],
+          "media_source_tweet_id": [
+            "2127423830192955610"
+          ]
+        },
+        "author_id": "1360161759257104384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127553326174666864",
+        "created_at": "2026-12-01T00:00:15.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T01:00:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127553326174666864"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1410093182176530437",
+              "start": 3,
+              "username": "CoolJX4"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/DrzopoPXvu",
+              "end": 48,
+              "expanded_url": "https://x.com/CoolJX4/status/2127423830192955610/photo/1",
+              "media_key": "3_2127423822475468800",
+              "start": 25,
+              "url": "https://t.co/DrzopoPXvu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127553326174666864",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127423822475468800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127423830192955610",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @CoolJX4: 這種頭像的傻子怎麼追？ https://t.co/DrzopoPXvu"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127423822475468800"
+          ]
+        },
+        "author_id": "1410093182176530437",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127423830192955610",
+        "created_at": "2026-11-30T15:25:41.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T16:25:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127423830192955610"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DrzopoPXvu",
+              "end": 35,
+              "expanded_url": "https://x.com/CoolJX4/status/2127423830192955610/photo/1",
+              "media_key": "3_2127423822475468800",
+              "start": 12,
+              "url": "https://t.co/DrzopoPXvu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127423830192955610",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127423822475468800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 179,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "這種頭像的傻子怎麼追？ https://t.co/DrzopoPXvu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2127553326174666864",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121999652962910208/aeJAxc67_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 860,
+          "following_count": 766,
+          "like_count": 22833,
+          "listed_count": 2,
+          "media_count": 476,
+          "tweet_count": 5574
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-30T04:31:11.000Z",
+        "description": "≧ω≦≧∇≦≧ω≦≧∇≦\n薯條：@Flowers8964\n小號：@RisingStar97606\n好朋朋：@SnAuFlat\n媽媽：@mitorikoko",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 28,
+                "start": 16,
+                "username": "Flowers8964"
+              },
+              {
+                "end": 48,
+                "start": 32,
+                "username": "RisingStar97606"
+              },
+              {
+                "end": 62,
+                "start": 53,
+                "username": "SnAuFlat"
+              },
+              {
+                "end": 77,
+                "start": 66,
+                "username": "mitorikoko"
+              }
+            ]
+          }
+        },
+        "id": "1410093182176530437",
+        "is_identity_verified": false,
+        "location": "Malaysia",
+        "most_recent_tweet_id": "2127433574546874526",
+        "name": "私は 進軒 (｡’▽’｡)♡",
+        "pinned_tweet_id": "1697622511188623794",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1410093182176530437/1696158043",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102060530165014528/FRQG1pVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 864,
+          "following_count": 1088,
+          "like_count": 99526,
+          "listed_count": 3,
+          "media_count": 1216,
+          "tweet_count": 11608
+        },
+        "url": "",
+        "username": "CoolJX4",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

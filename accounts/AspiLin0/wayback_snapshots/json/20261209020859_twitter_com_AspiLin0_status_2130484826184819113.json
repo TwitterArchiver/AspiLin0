@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2130484826184819113",
+    "created_at": "2026-12-09T02:08:59.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T03:08:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130484826184819113"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/catseastar/sta…",
+          "end": 92,
+          "expanded_url": "https://twitter.com/catseastar/status/2130119039263629458",
+          "start": 69,
+          "url": "https://t.co/558qCF7nBj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130484826184819113",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 2,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130119039263629458",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "但从另一个视角看正是因为有了激素改变最后才成为了跨（x\n所以我们甚至要感谢原生激素\n——\n本质上是在没有控制变量的情况下不能做因果分析呢 https://t.co/558qCF7nBj"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2130484826184819113",
+        "created_at": "2026-12-09T02:08:59.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T03:08:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130484826184819113"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/catseastar/sta…",
+              "end": 92,
+              "expanded_url": "https://twitter.com/catseastar/status/2130119039263629458",
+              "start": 69,
+              "url": "https://t.co/558qCF7nBj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130484826184819113",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130119039263629458",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "但从另一个视角看正是因为有了激素改变最后才成为了跨（x\n所以我们甚至要感谢原生激素\n——\n本质上是在没有控制变量的情况下不能做因果分析呢 https://t.co/558qCF7nBj"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2052289348704534528",
+        "conversation_id": "2130119039263629458",
+        "created_at": "2026-12-08T01:55:29.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T02:55:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130119039263629458"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130119039263629458",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 5930,
+          "like_count": 188,
+          "quote_count": 4,
+          "reply_count": 9,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "激素会改变一个人的大脑\n如果一个跨被原生激素污染了18年仍有自我意识\n我不敢想ta有多强大"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2130484826184819113",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 863,
+          "following_count": 770,
+          "like_count": 23089,
+          "listed_count": 2,
+          "media_count": 485,
+          "tweet_count": 5676
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-07T07:28:34.000Z",
+        "description": "安那其陣線，LGBT+，神經多樣性權利\n理想主義瘋子/双性恋/性别保密协议/本人鄭州可面基\n東方眾/mc玩家/生地史雜學/天文學/亚文化/\n\n老婆：@HChiba520",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 84,
+                "start": 74,
+                "username": "HChiba520"
+              }
+            ]
+          }
+        },
+        "id": "2052289348704534528",
+        "is_identity_verified": false,
+        "location": "雲南省澄江市，陽宗海",
+        "most_recent_tweet_id": "2130482124469997870",
+        "name": "太陽海星",
+        "pinned_tweet_id": "2079357160652480678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2052289348704534528/1778143922",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052310473853538304/-IUwMBGn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 473,
+          "following_count": 167,
+          "like_count": 7291,
+          "listed_count": 3,
+          "media_count": 97,
+          "tweet_count": 2117
+        },
+        "url": "",
+        "username": "Catseastar",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

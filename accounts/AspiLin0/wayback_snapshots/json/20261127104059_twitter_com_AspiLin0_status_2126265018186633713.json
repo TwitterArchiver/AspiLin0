@@ -1,0 +1,206 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2126265018186633713",
+    "created_at": "2026-11-27T10:40:59.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T11:40:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126265018186633713"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/TranquilityQAQ…",
+          "end": 69,
+          "expanded_url": "https://twitter.com/TranquilityQAQ/status/2125891513028956255",
+          "start": 46,
+          "url": "https://t.co/w9jaa3Rjrl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126265018186633713",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125891513028956255",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "感觉校医的两个精神科医生都还挺好的？一个是温柔学姐,一个基本上什么也不问五分钟就开完药（（ https://t.co/w9jaa3Rjrl"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2126265018186633713",
+        "created_at": "2026-11-27T10:40:59.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T11:40:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126265018186633713"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/TranquilityQAQ…",
+              "end": 69,
+              "expanded_url": "https://twitter.com/TranquilityQAQ/status/2125891513028956255",
+              "start": 46,
+              "url": "https://t.co/w9jaa3Rjrl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126265018186633713",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125891513028956255",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "感觉校医的两个精神科医生都还挺好的？一个是温柔学姐,一个基本上什么也不问五分钟就开完药（（ https://t.co/w9jaa3Rjrl"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2068390546192879617",
+        "conversation_id": "2125891513028956255",
+        "created_at": "2026-11-26T09:56:48.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T10:56:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125891513028956255"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125891513028956255",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 228,
+          "impression_count": 301907,
+          "like_count": 4237,
+          "quote_count": 53,
+          "reply_count": 304,
+          "retweet_count": 149
+        },
+        "reply_settings": "everyone",
+        "text": "在中国，但凡你看过一次心理医生，你都不会建议别人心理有问题的时候去找这些傻逼……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2126265018186633713",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121999652962910208/aeJAxc67_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 860,
+          "following_count": 767,
+          "like_count": 22761,
+          "listed_count": 2,
+          "media_count": 475,
+          "tweet_count": 5545
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-20T17:49:46.000Z",
+        "description": "以前是“欢迎理性友好平等交流(｡•̀ᴗ-)ok😸”\n原则上会这样，但是现在见了太多傻逼以后不想再这样了……该骂就骂回去\n润学|薄肌l英语|复利",
+        "id": "2068390546192879617",
+        "is_identity_verified": true,
+        "location": "巨婴国",
+        "most_recent_tweet_id": "2126253446663635016",
+        "name": "森屿",
+        "pinned_tweet_id": "2122647331736785205",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2068390546192879617/1791220859",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103188144908816384/Wcq_Y4X6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8211,
+          "following_count": 6185,
+          "like_count": 7724,
+          "listed_count": 1,
+          "media_count": 367,
+          "tweet_count": 6423
+        },
+        "url": "",
+        "username": "TranquilityQAQ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

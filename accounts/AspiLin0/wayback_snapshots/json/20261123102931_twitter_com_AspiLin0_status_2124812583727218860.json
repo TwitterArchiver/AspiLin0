@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2124812583727218860",
+    "created_at": "2026-11-23T10:29:31.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T11:29:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124812583727218860"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/yinsuecci/stat…",
+          "end": 80,
+          "expanded_url": "https://twitter.com/yinsuecci/status/2124805158744056270",
+          "start": 57,
+          "url": "https://t.co/lXJwABqgtT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124812583727218860",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124805158744056270",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "机器证明和人类证明似乎不太好区分\n\n我或许以为数学会变成某种智力游戏，作为闲暇午后的消遣，或者引入某种PVP机制 https://t.co/lXJwABqgtT"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2124812583727218860",
+        "created_at": "2026-11-23T10:29:31.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T11:29:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124812583727218860"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yinsuecci/stat…",
+              "end": 80,
+              "expanded_url": "https://twitter.com/yinsuecci/status/2124805158744056270",
+              "start": 57,
+              "url": "https://t.co/lXJwABqgtT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124812583727218860",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124805158744056270",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "机器证明和人类证明似乎不太好区分\n\n我或许以为数学会变成某种智力游戏，作为闲暇午后的消遣，或者引入某种PVP机制 https://t.co/lXJwABqgtT"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1841098665001435141",
+        "conversation_id": "2124805158744056270",
+        "created_at": "2026-11-23T10:00:01.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T11:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124805158744056270"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yinsuecci/stat…",
+              "end": 160,
+              "expanded_url": "https://twitter.com/yinsuecci/status/2124780387989958857",
+              "start": 137,
+              "url": "https://t.co/rqjmgIdBnD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124805158744056270",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 323,
+          "like_count": 6,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124780387989958857",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "然后还有一个我的小预测\n\n我觉得以后机器证明和人类证明会走向两个不同的路，就像手工艺品和工业制品的区别\n\n人类证明是把一个困难的结论，通过一个相对较短的计算和逻辑链，封装进你的脑子里\n\n机器证明就是告诉你，“xx猜想”是正确的，你可以在工业中使用\n\n会走向工艺和工业的差别 https://t.co/rqjmgIdBnD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2124812583727218860",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121999652962910208/aeJAxc67_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 856,
+          "following_count": 766,
+          "like_count": 22700,
+          "listed_count": 2,
+          "media_count": 472,
+          "tweet_count": 5521
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-01T12:52:21.000Z",
+        "description": "Math ｜ Investment ｜ AI\n🎓 08男大，努力攒学费中\n⚡ 境外代充 / 数学竞赛，高中数理化授课\n💬 纯音乐 / 写文看文 / 投资心得\n📌 请称呼我：小樱\nEn & Ch",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+LSzCWv_H4HM1Y…",
+                "end": 23,
+                "expanded_url": "https://t.me/+LSzCWv_H4HM1YTQ1",
+                "start": 0,
+                "url": "https://t.co/1pvXRAKJkZ"
+              }
+            ]
+          }
+        },
+        "id": "1841098665001435141",
+        "is_identity_verified": false,
+        "location": "Mars",
+        "most_recent_tweet_id": "2124805158744056270",
+        "name": "櫻序曦葉",
+        "pinned_tweet_id": "2101245194608009216",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1841098665001435141/1759751689",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975161887664050176/xM8Jqs6-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4237,
+          "following_count": 320,
+          "like_count": 488,
+          "listed_count": 3,
+          "media_count": 737,
+          "tweet_count": 2751
+        },
+        "url": "https://t.co/1pvXRAKJkZ",
+        "username": "yinsuecci",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130278363688230912"
+      ]
+    },
+    "author_id": "1360161759257104384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2130278376015544516",
+    "created_at": "2026-12-08T12:28:38.000Z",
+    "display_text_range": [
+      0,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T13:28:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130278376015544516"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/jJnNb9OyUU",
+          "end": 45,
+          "expanded_url": "https://x.com/AspiLin0/status/2130278376015544516/photo/1",
+          "media_key": "3_2130278363688230912",
+          "start": 22,
+          "url": "https://t.co/jJnNb9OyUU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130278376015544516",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2130278363688230912"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "心理课捏的黏土（\n看起来很有艺术天赋了（x https://t.co/jJnNb9OyUU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2130278363688230912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBE4pRWYAAqiiH.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130278363688230912"
+          ]
+        },
+        "author_id": "1360161759257104384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2130278376015544516",
+        "created_at": "2026-12-08T12:28:38.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T13:28:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130278376015544516"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jJnNb9OyUU",
+              "end": 45,
+              "expanded_url": "https://x.com/AspiLin0/status/2130278376015544516/photo/1",
+              "media_key": "3_2130278363688230912",
+              "start": 22,
+              "url": "https://t.co/jJnNb9OyUU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130278376015544516",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130278363688230912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "心理课捏的黏土（\n看起来很有艺术天赋了（x https://t.co/jJnNb9OyUU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2130278376015544516",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 863,
+          "following_count": 770,
+          "like_count": 23066,
+          "listed_count": 2,
+          "media_count": 485,
+          "tweet_count": 5667
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

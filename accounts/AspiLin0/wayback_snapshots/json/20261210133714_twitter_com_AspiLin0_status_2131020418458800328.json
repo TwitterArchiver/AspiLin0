@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2131020418458800328",
+    "created_at": "2026-12-10T13:37:14.000Z",
+    "display_text_range": [
+      0,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T14:37:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131020418458800328"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2059651873846816769",
+          "start": 3,
+          "username": "Nuyoims"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131020418458800328",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130993499973841040",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Nuyoims: 想来想去还是想恋爱啊，但是其实很矛盾，并不是性压抑，只是想被亲亲抱抱想被呵护想被占有想被爱而已！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2131020418458800328",
+        "created_at": "2026-12-10T13:37:14.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T14:37:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131020418458800328"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2059651873846816769",
+              "start": 3,
+              "username": "Nuyoims"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131020418458800328",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130993499973841040",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Nuyoims: 想来想去还是想恋爱啊，但是其实很矛盾，并不是性压抑，只是想被亲亲抱抱想被呵护想被占有想被爱而已！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2059651873846816769",
+        "conversation_id": "2130993499973841040",
+        "created_at": "2026-12-10T11:50:16.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T12:50:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130993499973841040"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130993499973841040",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1545,
+          "like_count": 60,
+          "quote_count": 1,
+          "reply_count": 16,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "想来想去还是想恋爱啊，但是其实很矛盾，并不是性压抑，只是想被亲亲抱抱想被呵护想被占有想被爱而已！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2131020418458800328",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 867,
+          "following_count": 771,
+          "like_count": 23173,
+          "listed_count": 2,
+          "media_count": 488,
+          "tweet_count": 5710
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-27T15:08:22.000Z",
+        "description": "只在晚上回复",
+        "id": "2059651873846816769",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131015218864214513",
+        "name": "Nuyo",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059651873846816769/1796814956",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130622340539310080/AIg31j2V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 109,
+          "following_count": 9,
+          "like_count": 194,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 147
+        },
+        "url": "",
+        "username": "Nuyoims",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

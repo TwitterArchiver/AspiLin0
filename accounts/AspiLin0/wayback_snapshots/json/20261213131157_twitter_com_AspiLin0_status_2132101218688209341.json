@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2132101218688209341",
+    "created_at": "2026-12-13T13:11:57.000Z",
+    "display_text_range": [
+      0,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T14:11:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132101218688209341"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1473368989170642945",
+          "start": 3,
+          "username": "dropl3tt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132101218688209341",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1215
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131857293151273370",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dropl3tt: quién va a querer a alguien que está deprimido siempre?"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2132101218688209341",
+        "created_at": "2026-12-13T13:11:57.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T14:11:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132101218688209341"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1473368989170642945",
+              "start": 3,
+              "username": "dropl3tt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132101218688209341",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1215
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131857293151273370",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dropl3tt: quién va a querer a alguien que está deprimido siempre?"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1473368989170642945",
+        "conversation_id": "2131857293151273370",
+        "created_at": "2026-12-12T21:02:41.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T22:02:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131857293151273370"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131857293151273370",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 154,
+          "impression_count": 50787,
+          "like_count": 3740,
+          "quote_count": 84,
+          "reply_count": 31,
+          "retweet_count": 1215
+        },
+        "reply_settings": "everyone",
+        "text": "quién va a querer a alguien que está deprimido siempre?"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2132101218688209341",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 869,
+          "following_count": 780,
+          "like_count": 23277,
+          "listed_count": 2,
+          "media_count": 492,
+          "tweet_count": 5769
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-21T19:05:41.000Z",
+        "description": "⠀⠀⠀⠀⢀⢀⠀⣀⡀⠀⠀⠀\n⠀⠀⠀⠀⡞⠛⡥⠧⣍⠓⣄⡀\n⠀⣀⠤⠒⠣⣞⣁⣠⠤⢿⢲⠃\n⢸⡉⣉⡭⣍⠁⢠⠦⣄⣸⢸  \n⢸⠬⠤⠤⠬⠭⠥⠤⠤⠞⢸⠀\n⠀⠉⠉⠉⠉⠉⠉⠉⠉⠉⠁",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/dropl3tt/",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/dropl3tt/",
+                "start": 0,
+                "url": "https://t.co/yh9iszTOYB"
+              }
+            ]
+          }
+        },
+        "id": "1473368989170642945",
+        "is_identity_verified": false,
+        "location": "17 stgo",
+        "most_recent_tweet_id": "2131857596105810336",
+        "name": "₍^. .^₎Ⳋ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1473368989170642945/1793505371",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116725756331974656/bdAFrH_2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 420,
+          "following_count": 290,
+          "like_count": 11221,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 225
+        },
+        "url": "https://t.co/yh9iszTOYB",
+        "username": "dropl3tt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

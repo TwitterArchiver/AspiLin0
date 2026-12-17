@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2132009361702584474",
+    "created_at": "2026-12-13T07:10:43.000Z",
+    "display_text_range": [
+      13,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T08:10:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132010312156991891"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1801504752968339456",
+          "start": 0,
+          "username": "cs_yamabuki"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132010312156991891",
+    "in_reply_to_user_id": "1801504752968339456",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132010063057600855",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cs_yamabuki 平时工作日好像四点多才会有人（\n于是今天三点来看看🙃"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2132009361702584474",
+        "created_at": "2026-12-13T07:10:43.000Z",
+        "display_text_range": [
+          13,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T08:10:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132010312156991891"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1801504752968339456",
+              "start": 0,
+              "username": "cs_yamabuki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132010312156991891",
+        "in_reply_to_user_id": "1801504752968339456",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132010063057600855",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cs_yamabuki 平时工作日好像四点多才会有人（\n于是今天三点来看看🙃"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1801504752968339456",
+        "conversation_id": "2132009361702584474",
+        "created_at": "2026-12-13T07:09:44.000Z",
+        "display_text_range": [
+          10,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T08:09:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132010063057600855"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1360161759257104384",
+              "start": 0,
+              "username": "AspiLin0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132010063057600855",
+        "in_reply_to_user_id": "1360161759257104384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132009361702584474",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AspiLin0 因为今天是周末吧……这家一直挺火爆的来着"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2132010312156991891",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 869,
+          "following_count": 778,
+          "like_count": 23246,
+          "listed_count": 2,
+          "media_count": 491,
+          "tweet_count": 5759
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-14T06:39:51.000Z",
+        "description": "06 mtf | ZJU-CS(SE) 在读| infj\nArchlinux | VLM model | OS\nhrt since 2026.7.23 | 🍥 | 🏳️‍⚧️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "shanchui.cc",
+                "end": 23,
+                "expanded_url": "https://shanchui.cc",
+                "start": 0,
+                "url": "https://t.co/Oa05J9JibI"
+              }
+            ]
+          }
+        },
+        "id": "1801504752968339456",
+        "is_identity_verified": false,
+        "location": "Hangzhou,Zhejiang",
+        "most_recent_tweet_id": "2132010063057600855",
+        "name": "yamabuki 山吹",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801504752968339456/1784965752",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130696483708235777/YqVeKnwV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1013,
+          "following_count": 677,
+          "like_count": 450,
+          "listed_count": 1,
+          "media_count": 81,
+          "tweet_count": 687
+        },
+        "url": "https://t.co/Oa05J9JibI",
+        "username": "cs_yamabuki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

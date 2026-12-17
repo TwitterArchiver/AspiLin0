@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2125161695064838326",
+    "created_at": "2026-11-24T12:38:16.000Z",
+    "display_text_range": [
+      13,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T13:38:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125207371580661862"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1801504752968339456",
+          "start": 0,
+          "username": "cs_yamabuki"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125207371580661862",
+    "in_reply_to_user_id": "1801504752968339456",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125161695064838326",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cs_yamabuki 抱抱…\n我在zjg这边开这个药没有任何人管我，或许来这里看？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2125161695064838326",
+        "created_at": "2026-11-24T12:38:16.000Z",
+        "display_text_range": [
+          13,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T13:38:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125207371580661862"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1801504752968339456",
+              "start": 0,
+              "username": "cs_yamabuki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125207371580661862",
+        "in_reply_to_user_id": "1801504752968339456",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125161695064838326",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cs_yamabuki 抱抱…\n我在zjg这边开这个药没有任何人管我，或许来这里看？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1801504752968339456",
+        "conversation_id": "2125161695064838326",
+        "created_at": "2026-11-24T09:36:46.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T10:36:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125161695064838326"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/cs_yamabuki/st…",
+              "end": 89,
+              "expanded_url": "https://twitter.com/cs_yamabuki/status/2125129287842120161",
+              "start": 66,
+              "url": "https://t.co/kIRArH4v2X"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125161695064838326",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 256,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125129287842120161",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "医生开了西酞普兰，应该能好点\n但是坏消息是医生执意要联系导员，然后让导员联系家长\n希望我忍住别炸柜，我承受不了bad ending https://t.co/kIRArH4v2X"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2125207371580661862",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121999652962910208/aeJAxc67_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 861,
+          "following_count": 766,
+          "like_count": 22734,
+          "listed_count": 2,
+          "media_count": 474,
+          "tweet_count": 5532
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-14T06:39:51.000Z",
+        "description": "06 mtf | ZJU-CS(SE) 在读| infj\nArchlinux | VLM model | OS\nhrt | 🍥 | 🏳️‍⚧️\n欢迎来博客留言喵",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "shanchui.cc",
+                "end": 23,
+                "expanded_url": "https://shanchui.cc",
+                "start": 0,
+                "url": "https://t.co/Oa05J9JQ1g"
+              }
+            ]
+          }
+        },
+        "id": "1801504752968339456",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125174614750101824",
+        "name": "yamabuki 山吹",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801504752968339456/1784965752",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116904912118562816/ysk423vy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 683,
+          "following_count": 653,
+          "like_count": 260,
+          "listed_count": 1,
+          "media_count": 73,
+          "tweet_count": 568
+        },
+        "url": "https://t.co/Oa05J9JQ1g",
+        "username": "cs_yamabuki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124813332586590208",
+        "3_2124813332599205889"
+      ]
+    },
+    "author_id": "1360161759257104384",
+    "conversation_id": "2124813346549473303",
+    "created_at": "2026-11-23T10:32:33.000Z",
+    "display_text_range": [
+      0,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T11:32:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124813346549473303"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/p57F4bRZhI",
+          "end": 85,
+          "expanded_url": "https://x.com/AspiLin0/status/2124813346549473303/photo/1",
+          "media_key": "3_2124813332586590208",
+          "start": 62,
+          "url": "https://t.co/p57F4bRZhI"
+        },
+        {
+          "display_url": "pic.x.com/p57F4bRZhI",
+          "end": 85,
+          "expanded_url": "https://x.com/AspiLin0/status/2124813346549473303/photo/2",
+          "media_key": "3_2124813332599205889",
+          "start": 62,
+          "url": "https://t.co/p57F4bRZhI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124813346549473303",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124813332586590208"
+      },
+      {
+        "media_key": "3_2124813332599205889"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "左边是浙江大学数学系2025年的小类意向，右边是2026年的\n这似乎体现了某种从数学出逃的趋势\n今年的转专业肯定会很有意思 https://t.co/p57F4bRZhI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 796,
+        "media_key": "3_2124813332586590208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzad97WcAAjU2K.jpg",
+        "width": 2048
+      },
+      {
+        "height": 936,
+        "media_key": "3_2124813332599205889",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzad9-W8AEaOkz.jpg",
+        "width": 1261
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124813332586590208",
+            "3_2124813332599205889"
+          ]
+        },
+        "author_id": "1360161759257104384",
+        "conversation_id": "2124813346549473303",
+        "created_at": "2026-11-23T10:32:33.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T11:32:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124813346549473303"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/p57F4bRZhI",
+              "end": 85,
+              "expanded_url": "https://x.com/AspiLin0/status/2124813346549473303/photo/1",
+              "media_key": "3_2124813332586590208",
+              "start": 62,
+              "url": "https://t.co/p57F4bRZhI"
+            },
+            {
+              "display_url": "pic.x.com/p57F4bRZhI",
+              "end": 85,
+              "expanded_url": "https://x.com/AspiLin0/status/2124813346549473303/photo/2",
+              "media_key": "3_2124813332599205889",
+              "start": 62,
+              "url": "https://t.co/p57F4bRZhI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124813346549473303",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124813332586590208"
+          },
+          {
+            "media_key": "3_2124813332599205889"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "左边是浙江大学数学系2025年的小类意向，右边是2026年的\n这似乎体现了某种从数学出逃的趋势\n今年的转专业肯定会很有意思 https://t.co/p57F4bRZhI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2124813346549473303",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121999652962910208/aeJAxc67_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 856,
+          "following_count": 766,
+          "like_count": 22702,
+          "listed_count": 2,
+          "media_count": 473,
+          "tweet_count": 5522
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

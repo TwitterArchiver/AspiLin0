@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2126000361768923579",
+    "created_at": "2026-11-26T17:09:20.000Z",
+    "display_text_range": [
+      0,
+      132
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T18:09:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126000361768923579"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1390652924481527810",
+          "start": 3,
+          "username": "zqtlovekris99"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126000361768923579",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 15
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125584146269630773",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zqtlovekris99: 在推上只需要表现出一副对性少数友好的样子，把自己包装成mtf，在别人的评论里多发点摸摸抱抱，就可以获得舆论的支持，之前不管干过多坏的事都会被忘掉。等自己需要的时候，说一句我有精神疾病，我好难受，就可以获得很多人的安慰和支持。…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2126000361768923579",
+        "created_at": "2026-11-26T17:09:20.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T18:09:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126000361768923579"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1390652924481527810",
+              "start": 3,
+              "username": "zqtlovekris99"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126000361768923579",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125584146269630773",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zqtlovekris99: 在推上只需要表现出一副对性少数友好的样子，把自己包装成mtf，在别人的评论里多发点摸摸抱抱，就可以获得舆论的支持，之前不管干过多坏的事都会被忘掉。等自己需要的时候，说一句我有精神疾病，我好难受，就可以获得很多人的安慰和支持。…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1390652924481527810",
+        "conversation_id": "2125584146269630773",
+        "created_at": "2026-11-25T13:35:26.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T14:35:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125584146269630773"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125584146269630773",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "在推上只需要表现出一副对性少数友好的样子，把自己包装成mtf，在别人的评论里多发点摸摸抱抱，就可以获得舆论的支持，之前不管干过多坏的事都会被忘掉。等自己需要的时候，说一句我有精神疾病，我好难受，就可以获得很多人的安慰和支持。\n因为0个人在意你真正是什么样的人，大家都是逢场作戏，这也是我在某些地方风评甚至不如tyw的原因，我不想假装对所有人好意，也不会掩饰对某些人的恶意，导致我到现在都有人翻我几年前的言论说我是神人，到了别人那就是大家都有不成熟的时候就原谅他了。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 8369,
+          "like_count": 262,
+          "quote_count": 2,
+          "reply_count": 18,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "在推上只需要表现出一副对性少数友好的样子，把自己包装成mtf，在别人的评论里多发点摸摸抱抱，就可以获得舆论的支持，之前不管干过多坏的事都会被忘掉。等自己需要的时候，说一句我有精神疾病，我好难受，就可以获得很多人的安慰和支持。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2126000361768923579",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121999652962910208/aeJAxc67_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 860,
+          "following_count": 767,
+          "like_count": 22757,
+          "listed_count": 2,
+          "media_count": 475,
+          "tweet_count": 5543
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-07T13:02:12.000Z",
+        "description": "翻车顺女喵，备用 @Grtr_nk\n🍀关注竹蜻蜓喵谢谢喵🍀回fo请私信谢谢喵 | 闺蜜 @richelieu_ego 🐱 @Citrus_amara",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 9,
+                "username": "Grtr_nk"
+              },
+              {
+                "end": 58,
+                "start": 44,
+                "username": "richelieu_ego"
+              },
+              {
+                "end": 74,
+                "start": 61,
+                "username": "Citrus_amara"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekotonbo1",
+                "end": 23,
+                "expanded_url": "http://ngl.link/nekotonbo1",
+                "start": 0,
+                "url": "https://t.co/WeibacoXza"
+              }
+            ]
+          }
+        },
+        "id": "1390652924481527810",
+        "is_identity_verified": false,
+        "location": "求求你们多发点提问箱吧😭",
+        "most_recent_tweet_id": "2125984430904975694",
+        "name": "🍀🍥竹蜻蜓🍥🍀",
+        "pinned_tweet_id": "2100121987654045882",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1390652924481527810/1759414168",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2005202233164709888/10McwBTc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14831,
+          "following_count": 1849,
+          "like_count": 26789,
+          "listed_count": 16,
+          "media_count": 6534,
+          "tweet_count": 30798
+        },
+        "url": "https://t.co/WeibacoXza",
+        "username": "zqtlovekris99",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

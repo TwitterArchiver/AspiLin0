@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2128020396809084928",
+          "name": "テスト12月"
+        }
+      }
+    ],
+    "conversation_id": "2129557245482668509",
+    "created_at": "2026-12-06T12:43:07.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T13:43:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129557245482668509"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2013469564575850496",
+          "start": 3,
+          "username": "Catbug1027"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129557245482668509",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 2,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129479799555178500",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Catbug1027: 好孤独好孤独好孤独有没有住上海松江站附近的跨女姐妹可以一起面基的\n来上海一年多了依旧是0社交，每天除了工作就是工作…\n虽然猫猫虫很社恐，也没有什么会玩的，不过如果你愿意带猫猫虫一起玩，猫猫虫会很感激你的喵\n其它地方也行，猫猫虫会定期随机刷新在上海…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2129557245482668509",
+        "created_at": "2026-12-06T12:43:07.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T13:43:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129557245482668509"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2013469564575850496",
+              "start": 3,
+              "username": "Catbug1027"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129557245482668509",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129479799555178500",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Catbug1027: 好孤独好孤独好孤独有没有住上海松江站附近的跨女姐妹可以一起面基的\n来上海一年多了依旧是0社交，每天除了工作就是工作…\n虽然猫猫虫很社恐，也没有什么会玩的，不过如果你愿意带猫猫虫一起玩，猫猫虫会很感激你的喵\n其它地方也行，猫猫虫会定期随机刷新在上海…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2013469564575850496",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2129479799555178500",
+        "created_at": "2026-12-06T07:35:22.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T08:35:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129479799555178500"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129479799555178500",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 4851,
+          "like_count": 65,
+          "quote_count": 0,
+          "reply_count": 20,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "好孤独好孤独好孤独有没有住上海松江站附近的跨女姐妹可以一起面基的\n来上海一年多了依旧是0社交，每天除了工作就是工作…\n虽然猫猫虫很社恐，也没有什么会玩的，不过如果你愿意带猫猫虫一起玩，猫猫虫会很感激你的喵\n其它地方也行，猫猫虫会定期随机刷新在上海和深圳以及沿线城市的喵"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2129557245482668509",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 867,
+          "following_count": 769,
+          "like_count": 22998,
+          "listed_count": 2,
+          "media_count": 483,
+          "tweet_count": 5638
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-20T04:32:19.000Z",
+        "description": "浅浅地看一眼然后弱弱地走开🥺",
+        "id": "2013469564575850496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129555850981441914",
+        "name": "CatBug🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2013469564575850496/1796372436",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128766352207007744/Y5w2a7ut_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 164,
+          "following_count": 258,
+          "like_count": 26716,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 87
+        },
+        "url": "",
+        "username": "Catbug1027",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

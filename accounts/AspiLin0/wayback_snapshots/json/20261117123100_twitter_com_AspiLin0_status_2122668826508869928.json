@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2122303670876291498",
+    "created_at": "2026-11-17T12:31:00.000Z",
+    "display_text_range": [
+      17,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T13:31:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122668826508869928"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1643246417870491654",
+          "start": 0,
+          "username": "JamesDa55049936"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122668826508869928",
+    "in_reply_to_user_id": "1643246417870491654",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122303670876291498",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@JamesDa55049936 本身训练过程就是生成下文（\n让模型做一些违背本性的事自然难做到"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1232,
+        "media_key": "3_2122169906968084480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXN2SWHbQAAoSvr.jpg",
+        "width": 1277
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2122303670876291498",
+        "created_at": "2026-11-17T12:31:00.000Z",
+        "display_text_range": [
+          17,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T13:31:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122668826508869928"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1643246417870491654",
+              "start": 0,
+              "username": "JamesDa55049936"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122668826508869928",
+        "in_reply_to_user_id": "1643246417870491654",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122303670876291498",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JamesDa55049936 本身训练过程就是生成下文（\n让模型做一些违背本性的事自然难做到"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122169906968084480"
+          ],
+          "media_source_tweet_id": [
+            "2122169915759345998"
+          ]
+        },
+        "author_id": "1643246417870491654",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          }
+        ],
+        "conversation_id": "2122303670876291498",
+        "created_at": "2026-11-16T12:20:00.000Z",
+        "display_text_range": [
+          0,
+          178
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T13:20:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122303670876291498"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ykrVNn7YGv",
+              "end": 384,
+              "expanded_url": "https://x.com/KrishnaBuildsAI/status/2122169915759345998/photo/1",
+              "media_key": "3_2122169906968084480",
+              "start": 361,
+              "url": "https://t.co/ykrVNn7YGv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122303670876291498",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122169906968084480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "x.com/KrishnaBuildsA…",
+                "end": 384,
+                "expanded_url": "https://x.com/KrishnaBuildsAI/status/2122169915759345998/photo/1",
+                "start": 361,
+                "url": "https://t.co/ykrVNn7YGv"
+              }
+            ]
+          },
+          "text": "Google 最聪明的模型，居然是那个真正学会了闭嘴的。 🤣\n\n有人拿同一道题测试了 4 款 Gemini：\n\n要求只有一句话：不要回复。\n\n结果直接笑喷了：\n\n✅ Gemini 4 Hydrogen：真正保持沉默。\n\n❌ Gemini 4 Carbon：忍不住解释自己为什么不回复。\n\n❌ Gemini 4 Argon：回答「明白，我会保持安静」。\n\n❌ Gemini 3.5 Pro：写了一段话解释自己准备闭嘴。 💀\n\n4 个模型，只有 1 个真正做到，成功率 25%！\n\n好家伙，别人还在比 AI 能写多少代码，Google 已经开始比谁能少说一句废话。 🤡\n\n最讽刺的是，模型能力越来越强，连「不说话」这种最简单的指令，都未必能准确执行。\n\n真正的智能，有时候不是知道该说什么，而是知道什么时候一句话都不该说。\n https://t.co/ykrVNn7YGv"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 14613,
+          "like_count": 12,
+          "quote_count": 1,
+          "reply_count": 13,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Google 最聪明的模型，居然是那个真正学会了闭嘴的。 🤣\n\n有人拿同一道题测试了 4 款 Gemini：\n\n要求只有一句话：不要回复。\n\n结果直接笑喷了：\n\n✅ Gemini 4 Hydrogen：真正保持沉默。\n\n❌ Gemini 4 Carbon：忍不住解释自己为什么不回复。\n\n❌ Gemini 4 Argon：回答「明白，我会保持安静」。\n\n❌"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2122668826508869928",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121999652962910208/aeJAxc67_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 865,
+          "following_count": 769,
+          "like_count": 22668,
+          "listed_count": 2,
+          "media_count": 472,
+          "tweet_count": 5502
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-04T13:38:11.000Z",
+        "description": "AI & 美股 & Web3\n专注美股、宏观、Web3 投资机会分析\n长期跟踪科技股、加密资产、产业链变化\n不荐股，只分享研究和思考",
+        "id": "1643246417870491654",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122666059249639525",
+        "name": "路遥",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081379649293357056/RS2iErUY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6419,
+          "following_count": 6484,
+          "like_count": 17367,
+          "listed_count": 10,
+          "media_count": 368,
+          "tweet_count": 8333
+        },
+        "url": "",
+        "username": "JamesDa55049936",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

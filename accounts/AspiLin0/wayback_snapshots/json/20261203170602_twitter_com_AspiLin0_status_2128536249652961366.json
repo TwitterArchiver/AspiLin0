@@ -1,0 +1,343 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2128186808785588225"
+      ],
+      "media_source_tweet_id": [
+        "2128186826221310171"
+      ]
+    },
+    "author_id": "1360161759257104384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2128536249652961366",
+    "created_at": "2026-12-03T17:06:02.000Z",
+    "display_text_range": [
+      0,
+      132
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T18:06:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128536249652961366"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1335261868223590401",
+          "start": 3,
+          "username": "yerayherr"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HyRy6NMaNg",
+          "end": 132,
+          "expanded_url": "https://x.com/yerayherr/status/2128186826221310171/video/1",
+          "media_key": "13_2128186808785588225",
+          "start": 109,
+          "url": "https://t.co/HyRy6NMaNg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128536249652961366",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "13_2128186808785588225"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6581
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128186826221310171",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yerayherr: cuando lees sus mensajes y te das cuenta de que estás forzando a la persona a hablar contigo: https://t.co/HyRy6NMaNg"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 9366,
+        "height": 720,
+        "media_key": "13_2128186808785588225",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128186808785588225/img/da4CaPToOULyzKvC.jpg",
+        "public_metrics": {
+          "view_count": 267273
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128186808785588225/vid/avc1/432x270/snMi_3VleaaET5KP.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128186808785588225/vid/avc1/576x360/WLX88IPwOWti5U6H.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128186808785588225/vid/avc1/1152x720/ll-URyMCbhB02j_w.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128186808785588225/pl/vpN-F8w3rmphAKYV.m3u8"
+          }
+        ],
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128186808785588225"
+          ],
+          "media_source_tweet_id": [
+            "2128186826221310171"
+          ]
+        },
+        "author_id": "1360161759257104384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2128536249652961366",
+        "created_at": "2026-12-03T17:06:02.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T18:06:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128536249652961366"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1335261868223590401",
+              "start": 3,
+              "username": "yerayherr"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HyRy6NMaNg",
+              "end": 132,
+              "expanded_url": "https://x.com/yerayherr/status/2128186826221310171/video/1",
+              "media_key": "13_2128186808785588225",
+              "start": 109,
+              "url": "https://t.co/HyRy6NMaNg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128536249652961366",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2128186808785588225"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6581
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128186826221310171",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yerayherr: cuando lees sus mensajes y te das cuenta de que estás forzando a la persona a hablar contigo: https://t.co/HyRy6NMaNg"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128186808785588225"
+          ]
+        },
+        "author_id": "1335261868223590401",
+        "conversation_id": "2128186826221310171",
+        "created_at": "2026-12-02T17:57:33.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T18:57:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128186826221310171"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HyRy6NMaNg",
+              "end": 117,
+              "expanded_url": "https://x.com/yerayherr/status/2128186826221310171/video/1",
+              "media_key": "13_2128186808785588225",
+              "start": 94,
+              "url": "https://t.co/HyRy6NMaNg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128186826221310171",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2128186808785588225"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2556,
+          "impression_count": 629541,
+          "like_count": 39681,
+          "quote_count": 403,
+          "reply_count": 119,
+          "retweet_count": 6581
+        },
+        "reply_settings": "everyone",
+        "text": "cuando lees sus mensajes y te das cuenta de que estás forzando a la persona a hablar contigo: https://t.co/HyRy6NMaNg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2128536249652961366",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121999652962910208/aeJAxc67_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 860,
+          "following_count": 765,
+          "like_count": 22900,
+          "listed_count": 2,
+          "media_count": 479,
+          "tweet_count": 5602
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-05T16:37:01.000Z",
+        "description": "tuiteó todo | meta 20k | promo y colab dm",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/yerayherrr",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/yerayherrr",
+                "start": 0,
+                "url": "https://t.co/4Si3RJ8Dy2"
+              }
+            ]
+          }
+        },
+        "id": "1335261868223590401",
+        "is_identity_verified": false,
+        "location": "🇮🇨",
+        "most_recent_tweet_id": "2128522398462804136",
+        "name": "ًyeray•♡",
+        "pinned_tweet_id": "1574028456584790020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1335261868223590401/1707514076",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1756067110114009088/t6G_H_hk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13941,
+          "following_count": 126,
+          "like_count": 127877,
+          "listed_count": 48,
+          "media_count": 1563,
+          "tweet_count": 39111
+        },
+        "url": "https://t.co/4Si3RJ8Dy2",
+        "username": "yerayherr",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

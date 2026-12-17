@@ -1,0 +1,371 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2130299840139809275",
+    "created_at": "2026-12-08T13:53:55.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T14:53:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130299840139809275"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1366341201452916736",
+          "start": 3,
+          "username": "sogen_handa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130299840139809275",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13640
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126672209993408689",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sogen_handa: 不正アクセスによる個人情報流出が相次いでいるので、脆弱性が高いwordpressを設置して、AIで生成した6億件の架空の個人情報をサーバーに設置、流出させる作品を作ってます。\n外部からのアクセスや攻撃もリアルタイムで可視化します。\n\n流出して行…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1368,
+        "media_key": "3_2126672202716393473",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYN1GcybsAEA-zW.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1368,
+        "media_key": "3_2126672202733096960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYN1Gc2akAADPLX.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1368,
+        "media_key": "3_2126672202691129344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYN1GcsaMAAUj1e.jpg",
+        "width": 2048
+      },
+      {
+        "height": 800,
+        "media_key": "3_2126672202682843136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYN1GcqbwAAJkHb.jpg",
+        "width": 1422
+      },
+      {
+        "height": 800,
+        "media_key": "3_2126672202645016577",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYN1GchakAED3y4.jpg",
+        "width": 1422
+      },
+      {
+        "height": 800,
+        "media_key": "3_2126672202745724928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYN1Gc5bQAAwXnr.jpg",
+        "width": 1422
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2130299840139809275",
+        "created_at": "2026-12-08T13:53:55.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T14:53:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130299840139809275"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1366341201452916736",
+              "start": 3,
+              "username": "sogen_handa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130299840139809275",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13640
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126672209993408689",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sogen_handa: 不正アクセスによる個人情報流出が相次いでいるので、脆弱性が高いwordpressを設置して、AIで生成した6億件の架空の個人情報をサーバーに設置、流出させる作品を作ってます。\n外部からのアクセスや攻撃もリアルタイムで可視化します。\n\n流出して行…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126672202716393473",
+            "3_2126672202733096960",
+            "3_2126672202691129344",
+            "3_2126672202682843136",
+            "3_2126672202645016577",
+            "3_2126672202745724928"
+          ]
+        },
+        "author_id": "1366341201452916736",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126672209993408689",
+        "created_at": "2026-11-28T13:39:01.000Z",
+        "display_text_range": [
+          0,
+          147
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T14:39:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126672209993408689"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BWj6bSZJSm",
+              "end": 171,
+              "expanded_url": "https://x.com/sogen_handa/status/2126672209993408689/photo/1",
+              "media_key": "3_2126672202716393473",
+              "start": 148,
+              "url": "https://t.co/BWj6bSZJSm"
+            },
+            {
+              "display_url": "pic.x.com/BWj6bSZJSm",
+              "end": 171,
+              "expanded_url": "https://x.com/sogen_handa/status/2126672209993408689/photo/2",
+              "media_key": "3_2126672202733096960",
+              "start": 148,
+              "url": "https://t.co/BWj6bSZJSm"
+            },
+            {
+              "display_url": "pic.x.com/BWj6bSZJSm",
+              "end": 171,
+              "expanded_url": "https://x.com/sogen_handa/status/2126672209993408689/photo/3",
+              "media_key": "3_2126672202691129344",
+              "start": 148,
+              "url": "https://t.co/BWj6bSZJSm"
+            },
+            {
+              "display_url": "pic.x.com/BWj6bSZJSm",
+              "end": 171,
+              "expanded_url": "https://x.com/sogen_handa/status/2126672209993408689/photo/4",
+              "media_key": "3_2126672202682843136",
+              "start": 148,
+              "url": "https://t.co/BWj6bSZJSm"
+            },
+            {
+              "display_url": "pic.x.com/BWj6bSZJSm",
+              "end": 171,
+              "expanded_url": "https://x.com/sogen_handa/status/2126672209993408689/photo/5",
+              "media_key": "3_2126672202645016577",
+              "start": 148,
+              "url": "https://t.co/BWj6bSZJSm"
+            },
+            {
+              "display_url": "pic.x.com/BWj6bSZJSm",
+              "end": 171,
+              "expanded_url": "https://x.com/sogen_handa/status/2126672209993408689/photo/6",
+              "media_key": "3_2126672202745724928",
+              "start": 148,
+              "url": "https://t.co/BWj6bSZJSm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126672209993408689",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2126672202716393473"
+          },
+          {
+            "media_key": "3_2126672202733096960"
+          },
+          {
+            "media_key": "3_2126672202691129344"
+          },
+          {
+            "media_key": "3_2126672202682843136"
+          },
+          {
+            "media_key": "3_2126672202645016577"
+          },
+          {
+            "media_key": "3_2126672202745724928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11599,
+          "impression_count": 6731227,
+          "like_count": 68775,
+          "quote_count": 2962,
+          "reply_count": 601,
+          "retweet_count": 13640
+        },
+        "reply_settings": "everyone",
+        "text": "不正アクセスによる個人情報流出が相次いでいるので、脆弱性が高いwordpressを設置して、AIで生成した6億件の架空の個人情報をサーバーに設置、流出させる作品を作ってます。\n外部からのアクセスや攻撃もリアルタイムで可視化します。\n\n流出して行った個人情報の価値を意図的に低下させていく試みです https://t.co/BWj6bSZJSm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2130299840139809275",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 863,
+          "following_count": 770,
+          "like_count": 23075,
+          "listed_count": 2,
+          "media_count": 485,
+          "tweet_count": 5670
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-01T10:55:12.000Z",
+        "description": "Media Artist / AudioVisual / Composer / Programmer\nKeio univ. sfc21/東京藝術大学大学院メディア映像専攻\nhttps://t.co/YwOkHFsYXO\ncontact : DM or sogenhanda@gmail.com",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "sogenhanda.com",
+                "end": 109,
+                "expanded_url": "http://sogenhanda.com",
+                "start": 86,
+                "url": "https://t.co/YwOkHFsYXO"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/sogenhanda?igs…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/sogenhanda?igsh=ODhnaXdnNmk5OHho&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/o7LYLrCpgx"
+              }
+            ]
+          }
+        },
+        "id": "1366341201452916736",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130295760159916400",
+        "name": "Sogen Handa / 半田壮玄",
+        "pinned_tweet_id": "2126672209993408689",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1366341201452916736/1785418644",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907143506877149184/AT0EU1b8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9232,
+          "following_count": 766,
+          "like_count": 6745,
+          "listed_count": 30,
+          "media_count": 63,
+          "tweet_count": 1260
+        },
+        "url": "https://t.co/o7LYLrCpgx",
+        "username": "sogen_handa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

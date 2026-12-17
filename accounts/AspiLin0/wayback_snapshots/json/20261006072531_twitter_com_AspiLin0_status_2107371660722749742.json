@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2107371660722749742",
+    "created_at": "2026-10-06T07:25:31.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T08:25:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107371660722749742"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1987885638038036480",
+          "start": 3,
+          "username": "mizorewww"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "xp.kfcv50.today",
+          "end": 41,
+          "expanded_url": "https://xp.kfcv50.today",
+          "start": 18,
+          "status": 200,
+          "title": "XGift · Premium 兑换",
+          "unwound_url": "https://xp.kfcv50.today",
+          "url": "https://t.co/tVfVVRflH5"
+        },
+        {
+          "display_url": "t.co/1L2j",
+          "end": 139,
+          "start": 122,
+          "url": "https://t.co/1L2j"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107371660722749742",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 11
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107344337898176806",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mizorewww: 现在 https://t.co/tVfVVRflH5 可以自助生成付给 X官方 的stripe付款链接了\n\n所有人都可以为自己超低价买蓝v了: \n人民币 16.4 3个月\n人民币 32.8 6个月\n\n我这边0抽成 https://t.co/1L2j…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2012,
+        "media_key": "3_2107343988625948672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT7KMUWawAAwsjQ.jpg",
+        "width": 1534
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2107371660722749742",
+        "created_at": "2026-10-06T07:25:31.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T08:25:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107371660722749742"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1987885638038036480",
+              "start": 3,
+              "username": "mizorewww"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "xp.kfcv50.today",
+              "end": 41,
+              "expanded_url": "https://xp.kfcv50.today",
+              "start": 18,
+              "status": 200,
+              "title": "XGift · Premium 兑换",
+              "unwound_url": "https://xp.kfcv50.today",
+              "url": "https://t.co/tVfVVRflH5"
+            },
+            {
+              "display_url": "t.co/1L2j",
+              "end": 139,
+              "start": 122,
+              "url": "https://t.co/1L2j"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107371660722749742",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 11
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107344337898176806",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mizorewww: 现在 https://t.co/tVfVVRflH5 可以自助生成付给 X官方 的stripe付款链接了\n\n所有人都可以为自己超低价买蓝v了: \n人民币 16.4 3个月\n人民币 32.8 6个月\n\n我这边0抽成 https://t.co/1L2j…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107343988625948672"
+          ]
+        },
+        "author_id": "1987885638038036480",
+        "conversation_id": "2107344337898176806",
+        "created_at": "2026-10-06T05:36:57.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T06:36:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107344337898176806"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "xp.kfcv50.today",
+              "end": 26,
+              "expanded_url": "https://xp.kfcv50.today",
+              "start": 3,
+              "status": 200,
+              "title": "XGift · Premium 兑换",
+              "unwound_url": "https://xp.kfcv50.today",
+              "url": "https://t.co/tVfVVRflH5"
+            },
+            {
+              "display_url": "pic.x.com/1L2j2kiWTO",
+              "end": 130,
+              "expanded_url": "https://x.com/mizorewww/status/2107344337898176806/photo/1",
+              "media_key": "3_2107343988625948672",
+              "start": 107,
+              "url": "https://t.co/1L2j2kiWTO"
+            },
+            {
+              "display_url": "x.com/mizorewww/stat…",
+              "end": 154,
+              "expanded_url": "https://twitter.com/mizorewww/status/2106257246787420395",
+              "start": 131,
+              "url": "https://t.co/t1BBby5Fzx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107344337898176806",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107343988625948672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "xp.kfcv50.today",
+                "end": 26,
+                "expanded_url": "http://xp.kfcv50.today",
+                "start": 3,
+                "url": "https://t.co/g0TIIl7bUK"
+              }
+            ]
+          },
+          "text": "现在 https://t.co/g0TIIl7bUK 可以自助生成付给 X官方 的stripe付款链接了\n\n所有人都可以为自己超低价买蓝v了: \n人民币 16.4 3个月\n人民币 32.8 6个月\n\n我这边0抽成"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 329,
+          "impression_count": 16980,
+          "like_count": 246,
+          "quote_count": 10,
+          "reply_count": 55,
+          "retweet_count": 11
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106257246787420395",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "现在 https://t.co/tVfVVRflH5 可以自助生成付给 X官方 的stripe付款链接了\n\n所有人都可以为自己超低价买蓝v了: \n人民币 16.4 3个月\n人民币 32.8 6个月\n\n我这边0抽成 https://t.co/1L2j2kiWTO https://t.co/t1BBby5Fzx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "暂空",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2107371660722749742",
+        "name": "阿司匹林片也是阿片",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101336352034074624/7MKOrvdk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 863,
+          "following_count": 771,
+          "like_count": 22529,
+          "listed_count": 2,
+          "media_count": 462,
+          "tweet_count": 5438
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-10T14:12:38.000Z",
+        "description": "大一\n开发者 交易员 欢迎私聊 兴趣使然 关注你说明我喜欢你 推文以玩抽象为主\ntelegram: @aac6fef",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 58,
+                "start": 50,
+                "username": "aac6fef"
+              }
+            ]
+          }
+        },
+        "id": "1987885638038036480",
+        "is_identity_verified": false,
+        "location": "Crazy Universe ",
+        "most_recent_tweet_id": "2107371617575907515",
+        "name": "雨夹雪❄️",
+        "pinned_tweet_id": "2082711443598971203",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987888073292881921/_qmTL0fK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6942,
+          "following_count": 1808,
+          "like_count": 41857,
+          "listed_count": 34,
+          "media_count": 1545,
+          "tweet_count": 7386
+        },
+        "url": "",
+        "username": "mizorewww",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

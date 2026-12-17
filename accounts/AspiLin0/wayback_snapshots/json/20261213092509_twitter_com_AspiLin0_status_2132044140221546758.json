@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2131875623492874494",
+    "created_at": "2026-12-13T09:25:09.000Z",
+    "display_text_range": [
+      19,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T10:25:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132044140221546758"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1751238664586465280",
+          "start": 0,
+          "username": "uettypi"
+        },
+        {
+          "end": 18,
+          "id": "1447499448649601025",
+          "start": 9,
+          "username": "LVTGW666"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132044140221546758",
+    "in_reply_to_user_id": "1751238664586465280",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131976407387705585",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@uettypi @LVTGW666 真的假的😭\n我真问的后面的人"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2131875623492874494",
+        "created_at": "2026-12-13T09:25:09.000Z",
+        "display_text_range": [
+          19,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T10:25:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132044140221546758"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1751238664586465280",
+              "start": 0,
+              "username": "uettypi"
+            },
+            {
+              "end": 18,
+              "id": "1447499448649601025",
+              "start": 9,
+              "username": "LVTGW666"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132044140221546758",
+        "in_reply_to_user_id": "1751238664586465280",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131976407387705585",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@uettypi @LVTGW666 真的假的😭\n我真问的后面的人"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1751238664586465280",
+        "conversation_id": "2131875623492874494",
+        "created_at": "2026-12-13T04:56:00.000Z",
+        "display_text_range": [
+          10,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T05:56:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131976407387705585"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1447499448649601025",
+              "start": 0,
+              "username": "LVTGW666"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131976407387705585",
+        "in_reply_to_user_id": "1447499448649601025",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1145,
+          "like_count": 29,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131875623492874494",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LVTGW666 一眼编的段子，考过的都知道准考证上会有频率"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2132044140221546758",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 869,
+          "following_count": 779,
+          "like_count": 23264,
+          "listed_count": 2,
+          "media_count": 491,
+          "tweet_count": 5761
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-27T13:40:17.000Z",
+        "description": "逸一时，误一世。\nOIer & CTFer　|　音ゲーム　|　GeoGuessr　|　Alan Turing",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "uettypi.top",
+                "end": 23,
+                "expanded_url": "http://uettypi.top",
+                "start": 0,
+                "url": "https://t.co/WlEu2gh97z"
+              }
+            ]
+          }
+        },
+        "id": "1751238664586465280",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131976407387705585",
+        "name": "uettypi",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1751238664586465280/1726504518",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033714455612428292/Q3j71uNO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63,
+          "following_count": 198,
+          "like_count": 16189,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 634
+        },
+        "url": "https://t.co/WlEu2gh97z",
+        "username": "uettypi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-11T09:49:03.000Z",
+        "description": "我是一直都是啥b啊 分析哲学倒数第6324人 重铸正统施特劳斯荣光，我辈义不容辞 备用小号@lvtgw8964 YouTube：https://t.co/wPvV77mrq4",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 55,
+                "start": 45,
+                "username": "lvtgw8964"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "youtube.com/channel/UCzPNz…",
+                "end": 87,
+                "expanded_url": "https://youtube.com/channel/UCzPNzUrZ6mQE_DdUyEzWfVQ?si=9P3osu1z2MSLK9OS",
+                "start": 64,
+                "url": "https://t.co/wPvV77mrq4"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/channel/UCzPNz…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/channel/UCzPNzUrZ6mQE_DdUyEzWfVQ?si=9P3osu1z2MSLK9OS",
+                "start": 0,
+                "url": "https://t.co/wPvV77mrq4"
+              }
+            ]
+          }
+        },
+        "id": "1447499448649601025",
+        "is_identity_verified": true,
+        "location": "Yokohama-shi Kanagawa",
+        "most_recent_tweet_id": "2132038571133694378",
+        "name": "利维坦冲浪里",
+        "pinned_tweet_id": "2098579868778918128",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1447499448649601025/1634922805",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1496193678477787137/gt41UKj__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 78091,
+          "following_count": 1088,
+          "like_count": 17419,
+          "listed_count": 336,
+          "media_count": 7036,
+          "tweet_count": 16099
+        },
+        "url": "https://t.co/wPvV77mrq4",
+        "username": "LVTGW666",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

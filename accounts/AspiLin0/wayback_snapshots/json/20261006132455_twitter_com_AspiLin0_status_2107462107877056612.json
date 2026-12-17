@@ -1,0 +1,159 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107462077870944256"
+      ]
+    },
+    "author_id": "1360161759257104384",
+    "conversation_id": "2107462107877056612",
+    "created_at": "2026-10-06T13:24:55.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T14:24:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107462107877056612"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/rHniQ7x0DR",
+          "end": 31,
+          "expanded_url": "https://x.com/AspiLin0/status/2107462107877056612/photo/1",
+          "media_key": "3_2107462077870944256",
+          "start": 8,
+          "url": "https://t.co/rHniQ7x0DR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107462107877056612",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2107462077870944256"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "又被清算了(( https://t.co/rHniQ7x0DR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1600,
+        "media_key": "3_2107462077870944256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT81mBEasAA_phu.jpg",
+        "width": 2560
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107462077870944256"
+          ]
+        },
+        "author_id": "1360161759257104384",
+        "conversation_id": "2107462107877056612",
+        "created_at": "2026-10-06T13:24:55.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T14:24:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107462107877056612"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rHniQ7x0DR",
+              "end": 31,
+              "expanded_url": "https://x.com/AspiLin0/status/2107462107877056612/photo/1",
+              "media_key": "3_2107462077870944256",
+              "start": 8,
+              "url": "https://t.co/rHniQ7x0DR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107462107877056612",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107462077870944256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "又被清算了(( https://t.co/rHniQ7x0DR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "暂空",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2107462107877056612",
+        "name": "阿司匹林片也是阿片",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101336352034074624/7MKOrvdk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 862,
+          "following_count": 771,
+          "like_count": 22532,
+          "listed_count": 2,
+          "media_count": 463,
+          "tweet_count": 5439
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129220807079649280",
+        "3_2129220807079743490",
+        "3_2129220807058706432"
+      ]
+    },
+    "author_id": "1360161759257104384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2128020396809084928",
+          "name": "テスト12月"
+        }
+      }
+    ],
+    "conversation_id": "2129220819511599565",
+    "created_at": "2026-12-05T14:26:17.000Z",
+    "display_text_range": [
+      0,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T15:26:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129220819511599565"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/zC0auw3YHQ",
+          "end": 43,
+          "expanded_url": "https://x.com/AspiLin0/status/2129220819511599565/photo/1",
+          "media_key": "3_2129220807079649280",
+          "start": 20,
+          "url": "https://t.co/zC0auw3YHQ"
+        },
+        {
+          "display_url": "pic.x.com/zC0auw3YHQ",
+          "end": 43,
+          "expanded_url": "https://x.com/AspiLin0/status/2129220819511599565/photo/2",
+          "media_key": "3_2129220807079743490",
+          "start": 20,
+          "url": "https://t.co/zC0auw3YHQ"
+        },
+        {
+          "display_url": "pic.x.com/zC0auw3YHQ",
+          "end": 43,
+          "expanded_url": "https://x.com/AspiLin0/status/2129220819511599565/photo/3",
+          "media_key": "3_2129220807058706432",
+          "start": 20,
+          "url": "https://t.co/zC0auw3YHQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129220819511599565",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2129220807079649280"
+      },
+      {
+        "media_key": "3_2129220807079743490"
+      },
+      {
+        "media_key": "3_2129220807058706432"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "猫猫，包子，会发光的楼\n还有可爱学姐🪼 https://t.co/zC0auw3YHQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2129220807079649280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYyDCv5aYAAi-jc.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2129220807079743490",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYyDCv5b0AIaX0d.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2129220807058706432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYyDCv0a0AAaCY4.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129220807079649280",
+            "3_2129220807079743490",
+            "3_2129220807058706432"
+          ]
+        },
+        "author_id": "1360161759257104384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2129220819511599565",
+        "created_at": "2026-12-05T14:26:17.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T15:26:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129220819511599565"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zC0auw3YHQ",
+              "end": 43,
+              "expanded_url": "https://x.com/AspiLin0/status/2129220819511599565/photo/1",
+              "media_key": "3_2129220807079649280",
+              "start": 20,
+              "url": "https://t.co/zC0auw3YHQ"
+            },
+            {
+              "display_url": "pic.x.com/zC0auw3YHQ",
+              "end": 43,
+              "expanded_url": "https://x.com/AspiLin0/status/2129220819511599565/photo/2",
+              "media_key": "3_2129220807079743490",
+              "start": 20,
+              "url": "https://t.co/zC0auw3YHQ"
+            },
+            {
+              "display_url": "pic.x.com/zC0auw3YHQ",
+              "end": 43,
+              "expanded_url": "https://x.com/AspiLin0/status/2129220819511599565/photo/3",
+              "media_key": "3_2129220807058706432",
+              "start": 20,
+              "url": "https://t.co/zC0auw3YHQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129220819511599565",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129220807079649280"
+          },
+          {
+            "media_key": "3_2129220807079743490"
+          },
+          {
+            "media_key": "3_2129220807058706432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "猫猫，包子，会发光的楼\n还有可爱学姐🪼 https://t.co/zC0auw3YHQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2129220819511599565",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 864,
+          "following_count": 766,
+          "like_count": 22957,
+          "listed_count": 2,
+          "media_count": 482,
+          "tweet_count": 5627
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

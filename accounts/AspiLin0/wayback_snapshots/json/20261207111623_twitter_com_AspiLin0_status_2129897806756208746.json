@@ -1,0 +1,301 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2129603277126086656"
+      ],
+      "media_source_tweet_id": [
+        "2129604216192946443"
+      ]
+    },
+    "author_id": "1360161759257104384",
+    "conversation_id": "2129897806756208746",
+    "created_at": "2026-12-07T11:16:23.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T12:16:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129897806756208746"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2033902336557649922",
+          "start": 3,
+          "username": "animalsawr7"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HNBfl17PEy",
+          "end": 40,
+          "expanded_url": "https://x.com/animalsawr7/status/2129604216192946443/video/1",
+          "media_key": "13_2129603277126086656",
+          "start": 17,
+          "url": "https://t.co/HNBfl17PEy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129897806756208746",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2129603277126086656"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 143
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129604216192946443",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @animalsawr7: https://t.co/HNBfl17PEy"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 11000,
+        "height": 1280,
+        "media_key": "13_2129603277126086656",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129603277126086656/img/Ntam9C0oCTwllUdc.jpg",
+        "public_metrics": {
+          "view_count": 2323
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129603277126086656/vid/avc1/320x568/anEAOUf5cIoE0n7U.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129603277126086656/vid/avc1/480x852/zrWx7yx2TBl88Zp0.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129603277126086656/vid/avc1/720x1280/6RIRpTosFC8MXl8m.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2129603277126086656/pl/e7PdqZrWH2-m2kgj.m3u8?v=ae9"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129603277126086656"
+          ],
+          "media_source_tweet_id": [
+            "2129604216192946443"
+          ]
+        },
+        "author_id": "1360161759257104384",
+        "conversation_id": "2129897806756208746",
+        "created_at": "2026-12-07T11:16:23.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T12:16:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129897806756208746"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2033902336557649922",
+              "start": 3,
+              "username": "animalsawr7"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HNBfl17PEy",
+              "end": 40,
+              "expanded_url": "https://x.com/animalsawr7/status/2129604216192946443/video/1",
+              "media_key": "13_2129603277126086656",
+              "start": 17,
+              "url": "https://t.co/HNBfl17PEy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129897806756208746",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2129603277126086656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 143
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129604216192946443",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @animalsawr7: https://t.co/HNBfl17PEy"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129603277126086656"
+          ]
+        },
+        "author_id": "2033902336557649922",
+        "conversation_id": "2129604216192946443",
+        "created_at": "2026-12-06T15:49:45.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T16:49:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129604216192946443"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HNBfl17PEy",
+              "end": 23,
+              "expanded_url": "https://x.com/animalsawr7/status/2129604216192946443/video/1",
+              "media_key": "13_2129603277126086656",
+              "start": 0,
+              "url": "https://t.co/HNBfl17PEy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129604216192946443",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2129603277126086656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 68,
+          "impression_count": 9757,
+          "like_count": 984,
+          "quote_count": 3,
+          "reply_count": 0,
+          "retweet_count": 143
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/HNBfl17PEy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2129897806756208746",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 867,
+          "following_count": 771,
+          "like_count": 23035,
+          "listed_count": 2,
+          "media_count": 483,
+          "tweet_count": 5653
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-17T13:45:16.000Z",
+        "description": "DISCOVERY IN THE funniest Funy 🦊",
+        "id": "2033902336557649922",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129727657755754639",
+        "name": "Animals of nature",
+        "pinned_tweet_id": "2128070949509734463",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033902336557649922/1796159347",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127872642917203968/gufLDfaz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11255,
+          "following_count": 5427,
+          "like_count": 1911,
+          "listed_count": 12,
+          "media_count": 7513,
+          "tweet_count": 8665
+        },
+        "url": "",
+        "username": "animalsawr7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

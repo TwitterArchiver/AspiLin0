@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2124565027244122582",
+    "created_at": "2026-11-23T01:30:54.000Z",
+    "display_text_range": [
+      15,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T02:30:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124677036136382738"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1950373762643480581",
+          "start": 0,
+          "username": "Kittykitty045"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124677036136382738",
+    "in_reply_to_user_id": "1950373762643480581",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124565027244122582",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kittykitty045 好哦"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2124565027244122582",
+        "created_at": "2026-11-23T01:30:54.000Z",
+        "display_text_range": [
+          15,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T02:30:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124677036136382738"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1950373762643480581",
+              "start": 0,
+              "username": "Kittykitty045"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124677036136382738",
+        "in_reply_to_user_id": "1950373762643480581",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124565027244122582",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kittykitty045 好哦"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1950373762643480581",
+        "conversation_id": "2124565027244122582",
+        "created_at": "2026-11-22T18:05:49.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T19:05:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124565027244122582"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124565027244122582",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 942,
+          "like_count": 30,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天小组作业不经意间提到我也在学化妆之类的，然后讨论到了 ffs 之类的事情\n\n然后同学后来聊到了大一时候见过的 ftm 什么的然后自己又说了什么激素治疗之类的\n\n然后，一个顺女同学就直接猜到我是啥了\n\n另一个朋友随口问我吃药没（）\n\n感觉，今天莫名其妙地出柜了，但是什么都没发生，被接纳了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2124677036136382738",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121999652962910208/aeJAxc67_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 857,
+          "following_count": 766,
+          "like_count": 22695,
+          "listed_count": 2,
+          "media_count": 472,
+          "tweet_count": 5517
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-30T01:52:08.000Z",
+        "description": "🍥| Machine Learning, Optimisation, Reinforcement Learning, Deep Learning | Mathematics |",
+        "id": "1950373762643480581",
+        "is_identity_verified": false,
+        "location": "Scotland ",
+        "most_recent_tweet_id": "2124676318008684788",
+        "name": "KittiKitti🍥",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105778088432836608/JGkVB4tU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 400,
+          "following_count": 1577,
+          "like_count": 14560,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 249
+        },
+        "url": "",
+        "username": "Kittykitty045",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

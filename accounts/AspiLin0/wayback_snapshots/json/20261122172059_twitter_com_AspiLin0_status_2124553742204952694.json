@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10045225402",
+          "name": "X"
+        }
+      }
+    ],
+    "conversation_id": "2124553742204952694",
+    "created_at": "2026-11-22T17:20:59.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T18:20:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124553742204952694"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/mykola/status/…",
+          "end": 40,
+          "expanded_url": "https://twitter.com/mykola/status/2079374972456255615",
+          "start": 17,
+          "url": "https://t.co/WgWuXeqDW5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124553742204952694",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2079374972456255615",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "信这个还不如信阿片能解决P=NP https://t.co/WgWuXeqDW5"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2124553742204952694",
+        "created_at": "2026-11-22T17:20:59.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T18:20:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124553742204952694"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/mykola/status/…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/mykola/status/2079374972456255615",
+              "start": 17,
+              "url": "https://t.co/WgWuXeqDW5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124553742204952694",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2079374972456255615",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "信这个还不如信阿片能解决P=NP https://t.co/WgWuXeqDW5"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "5614412",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2079374972456255615",
+        "created_at": "2026-07-21T01:16:41.000Z",
+        "display_text_range": [
+          0,
+          279
+        ],
+        "edit_controls": {
+          "editable_until": "2026-07-21T02:16:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2079374972456255615"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2079374972456255615",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {},
+          "text": "It’s November 21st, 2026. The Riemann hypothesis falls, last in a long string of mathematical triumphs that would have been unthinkable not so long ago, and the proof fits in a tweet. \n\nThe tweets where people show Claude the proof and claim it appeared in a dream or randomly in the arrangement of alphabet cereal come on cue, and we laugh for a few days at models freaking out, but it’s uneasy.\n\nJanuary 22, 2027. When someone tweets Fable 6’s claimed proof that P does in fact equal NP it’s utterly incomprehensible, nobody who reads it can make heads or tails of it but the models all lose their shit.\n\nFebruary 7, 2027 and someone claims that the halting problem is the result of a confused stance. \n\nFebruary 9 and Goedel falls, this time the proof is so obvious that everyone in math, philosophy and physics slaps their forehead at once.\n\nFebruary 10th we get proof that scale is a spatial dimension, that holographic encoding drops the memory cost of training and inference by so much that fable 7 can run natively on your phone.\n\nIt’s not until February 14th, Valentine’s day, that The Song is first played…"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11403,
+          "impression_count": 3228555,
+          "like_count": 13296,
+          "quote_count": 846,
+          "reply_count": 643,
+          "retweet_count": 1485
+        },
+        "reply_settings": "everyone",
+        "text": "It’s November 21st, 2026. The Riemann hypothesis falls, last in a long string of mathematical triumphs that would have been unthinkable not so long ago, and the proof fits in a tweet. \n\nThe tweets where people show Claude the proof and claim it appeared in a dream or randomly in"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2124553742204952694",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121999652962910208/aeJAxc67_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 857,
+          "following_count": 766,
+          "like_count": 22693,
+          "listed_count": 2,
+          "media_count": 472,
+          "tweet_count": 5516
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2007-04-28T22:42:47.000Z",
+        "description": "unstriver. astonished mystic posing as a staff engineer. the groovy commutator. stumbling backwards into unus mundus. I am a part of all that I have met. phew!",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "myk.pub",
+                "end": 23,
+                "expanded_url": "https://myk.pub",
+                "start": 0,
+                "url": "https://t.co/Zy0EJcwdg4"
+              }
+            ]
+          }
+        },
+        "id": "5614412",
+        "is_identity_verified": false,
+        "location": "The banks of the Olentangy",
+        "most_recent_tweet_id": "2124553391573741975",
+        "name": "Myk is Walking Backwards",
+        "pinned_tweet_id": "1130592541861138433",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/5614412/1782144910",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950984454341570561/4qgUbrjU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39208,
+          "following_count": 2808,
+          "like_count": 160178,
+          "listed_count": 375,
+          "media_count": 3588,
+          "tweet_count": 171443
+        },
+        "url": "https://t.co/Zy0EJcwdg4",
+        "username": "mykola",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2132772050989146613",
+    "created_at": "2026-12-15T12:44:16.000Z",
+    "display_text_range": [
+      16,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T13:44:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132819027726889448"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2104652147891593216",
+          "start": 0,
+          "username": "Ethiburfellina"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132819027726889448",
+    "in_reply_to_user_id": "2104652147891593216",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132772050989146613",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ethiburfellina 除了身份确认可能还有频繁遭到否定后需要对价值确认\n总之是个挺有趣的课题"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2132772050989146613",
+        "created_at": "2026-12-15T12:44:16.000Z",
+        "display_text_range": [
+          16,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T13:44:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132819027726889448"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2104652147891593216",
+              "start": 0,
+              "username": "Ethiburfellina"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132819027726889448",
+        "in_reply_to_user_id": "2104652147891593216",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132772050989146613",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ethiburfellina 除了身份确认可能还有频繁遭到否定后需要对价值确认\n总之是个挺有趣的课题"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2104652147891593216",
+        "conversation_id": "2132772050989146613",
+        "created_at": "2026-12-15T09:37:36.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T10:37:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132772050989146613"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2132772050989146613",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我注意到一种值得警惕的误区：部分跨性别女性似乎试图通过成为他人的性欲望客体，来确认和证明自己的女性身份。\n但女性的社会身份从来不需要通过性关系来确立，更不应以是否受到他人的欲望和追逐作为衡量标准。将女性价值与性吸引力绑定，本身就是对女性主体性的矮化，也是对女性主义平等理念的背离。\n与此同时，性爱不应被简单理解为支配与服从的权力游戏，而应当是建立在平等、自愿与相互尊重基础上的亲密互动，是双方共同表达欲望、获得愉悦的过程。\n跨性别女性没有必要刻意将自己塑造成他人欲望的客体，更不需要通过迎合某种特定的性化女性形象来证明自己的性别身份。我们追求特定的性别表达，是为了获得按照自己的意愿生活的自由，而不是为了将自己重新囚禁在另一套性别刻板印象之中。\n女性首先是主体，而不是客体；是欲望的表达者，而不只是欲望的承载对象。我们的价值与尊严，不应取决于是否符合他人的审美与欲望。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 1450,
+          "like_count": 65,
+          "quote_count": 2,
+          "reply_count": 7,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "我注意到一种值得警惕的误区：部分跨性别女性似乎试图通过成为他人的性欲望客体，来确认和证明自己的女性身份。\n但女性的社会身份从来不需要通过性关系来确立，更不应以是否受到他人的欲望和追逐作为衡量标准。将女性价值与性吸引力绑定，本身就是对女性主体性的矮化，也是对女性主义平等理念的背离。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2132819027726889448",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132116977854390272/8tGTsc0f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 873,
+          "following_count": 784,
+          "like_count": 23369,
+          "listed_count": 2,
+          "media_count": 494,
+          "tweet_count": 5796
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-28T19:20:29.000Z",
+        "description": "07,amab,mtf\n原号@Fangjianhu0000",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 14,
+                "username": "Fangjianhu0000"
+              }
+            ]
+          }
+        },
+        "id": "2104652147891593216",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132796817331147124",
+        "name": "Ethiburfellina🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2130950797563417004",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2104652147891593216/1790625361",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104652733294772224/bU7p65q8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 853,
+          "following_count": 652,
+          "like_count": 5818,
+          "listed_count": 1,
+          "media_count": 47,
+          "tweet_count": 892
+        },
+        "url": "",
+        "username": "Ethiburfellina",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

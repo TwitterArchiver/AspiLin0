@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2130524970128453797",
+    "created_at": "2026-12-09T13:25:48.000Z",
+    "display_text_range": [
+      14,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T14:25:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130655153745543236"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1977331244288671745",
+          "start": 0,
+          "username": "yunyun268394"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130655153745543236",
+    "in_reply_to_user_id": "1977331244288671745",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130524970128453797",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yunyun268394 看你的期望如何\n期望高了自然是惩罚\n期望低便是奖励了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2130524970128453797",
+        "created_at": "2026-12-09T13:25:48.000Z",
+        "display_text_range": [
+          14,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T14:25:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130655153745543236"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1977331244288671745",
+              "start": 0,
+              "username": "yunyun268394"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130655153745543236",
+        "in_reply_to_user_id": "1977331244288671745",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130524970128453797",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yunyun268394 看你的期望如何\n期望高了自然是惩罚\n期望低便是奖励了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1977331244288671745",
+        "conversation_id": "2130524970128453797",
+        "created_at": "2026-12-09T04:48:30.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T05:48:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130524970128453797"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130524970128453797",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 4254,
+          "like_count": 91,
+          "quote_count": 0,
+          "reply_count": 19,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "短暂的陪伴到底是奖励还是惩罚。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2130655153745543236",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 864,
+          "following_count": 770,
+          "like_count": 23124,
+          "listed_count": 2,
+          "media_count": 486,
+          "tweet_count": 5691
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-12T11:11:37.000Z",
+        "description": "匿名提问 ：https://t.co/56hxrbPA8R",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/l90504",
+                "end": 29,
+                "expanded_url": "https://ngl.link/l90504",
+                "start": 6,
+                "url": "https://t.co/56hxrbPA8R"
+              }
+            ]
+          }
+        },
+        "id": "1977331244288671745",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130634474685899014",
+        "name": "alive",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122270814129311744/--ffWRn2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 153,
+          "following_count": 4,
+          "like_count": 8846,
+          "listed_count": 0,
+          "media_count": 191,
+          "tweet_count": 1488
+        },
+        "url": "",
+        "username": "yunyun268394",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2125588401265217751",
+    "created_at": "2026-11-25T13:52:21.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T14:52:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125588401265217751"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/1337isnot1337/…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/1337isnot1337/status/2125248838751441354",
+          "start": 14,
+          "url": "https://t.co/D92QfHECX5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125588401265217751",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125248838751441354",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我们的数学会变成什么样子🥺 https://t.co/D92QfHECX5"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2125588401265217751",
+        "created_at": "2026-11-25T13:52:21.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T14:52:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125588401265217751"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/1337isnot1337/…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/1337isnot1337/status/2125248838751441354",
+              "start": 14,
+              "url": "https://t.co/D92QfHECX5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125588401265217751",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125248838751441354",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我们的数学会变成什么样子🥺 https://t.co/D92QfHECX5"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2110855928937357312",
+        "conversation_id": "2125248838751441354",
+        "created_at": "2026-11-24T15:23:03.000Z",
+        "display_text_range": [
+          0,
+          224
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T16:23:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125248838751441354"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "math drop, curated by myself and 6.2-astra. Contribute to 1337isnot1337/solved-conjectures development by creating an account on GitHub.",
+              "display_url": "github.com/1337isnot1337/…",
+              "end": 224,
+              "expanded_url": "https://github.com/1337isnot1337/solved-conjectures?v=4",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2125248841758773249/YvL77voC?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2125248841758773249/YvL77voC?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 201,
+              "status": 200,
+              "title": "GitHub - 1337isnot1337/solved-conjectures: math drop, curated by myself and 6.2-astra",
+              "unwound_url": "https://github.com/1337isnot1337/solved-conjectures?v=4",
+              "url": "https://t.co/Q2Q8fjnNlx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125248838751441354",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 163,
+          "impression_count": 127840,
+          "like_count": 559,
+          "quote_count": 15,
+          "reply_count": 32,
+          "retweet_count": 31
+        },
+        "reply_settings": "everyone",
+        "text": "My dot claims to have solved 55 more conjectures overnight. working through the lean verification now, but this will be insane if it all works out. i think they upgrades the dots from 6 to 6.2 astra!\n\nhttps://t.co/Q2Q8fjnNlx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2125588401265217751",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121999652962910208/aeJAxc67_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 862,
+          "following_count": 767,
+          "like_count": 22744,
+          "listed_count": 2,
+          "media_count": 475,
+          "tweet_count": 5539
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-15T22:11:14.000Z",
+        "description": "16 y.o. \ni like cs, biotech, ai, and math \nsenior @ imsa, student researcher @fermilab\ncreator of DOPPLERGEIST\ne/acc \nhttps://t.co/rypdhcTLLK\n\nalnst #1 fan ✨✨✨",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 77,
+                "username": "fermilab"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "itsdavis.com",
+                "end": 141,
+                "expanded_url": "https://itsdavis.com",
+                "start": 118,
+                "url": "https://t.co/rypdhcTLLK"
+              }
+            ]
+          }
+        },
+        "id": "2110855928937357312",
+        "is_identity_verified": false,
+        "location": "USA",
+        "most_recent_tweet_id": "2125471131335348473",
+        "name": "Cinna Davis",
+        "pinned_tweet_id": "2117682322212614503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110855928937357312/1793919150",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118472403428753408/SP8q74k5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5656,
+          "following_count": 104,
+          "like_count": 720,
+          "listed_count": 17,
+          "media_count": 42,
+          "tweet_count": 376
+        },
+        "url": "",
+        "username": "1337isnot1337",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

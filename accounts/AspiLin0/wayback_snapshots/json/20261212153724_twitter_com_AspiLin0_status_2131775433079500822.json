@@ -1,0 +1,343 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2131747844839342123",
+    "created_at": "2026-12-12T15:37:24.000Z",
+    "display_text_range": [
+      15,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T16:37:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131775433079500822"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1903061664137912320",
+          "start": 0,
+          "username": "lovelaina1201"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131775433079500822",
+    "in_reply_to_user_id": "1903061664137912320",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131747844839342123",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lovelaina1201 教教我"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1179,
+        "media_key": "3_2131747689209749504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZV9OpYbYAAXpky.jpg",
+        "width": 2556
+      },
+      {
+        "height": 1179,
+        "media_key": "3_2131747689205551104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZV9OpXbUAAM_Vn.jpg",
+        "width": 2556
+      },
+      {
+        "height": 1179,
+        "media_key": "3_2131747689213857792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZV9OpZaEAAT1vz.jpg",
+        "width": 2556
+      },
+      {
+        "height": 1179,
+        "media_key": "3_2131747689230749696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZV9Opdb0AA_7x6.jpg",
+        "width": 2556
+      },
+      {
+        "height": 1179,
+        "media_key": "3_2131747689222307840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZV9OpbbAAA5GRA.jpg",
+        "width": 2556
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2131747844839342123",
+        "created_at": "2026-12-12T15:37:24.000Z",
+        "display_text_range": [
+          15,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T16:37:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131775433079500822"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1903061664137912320",
+              "start": 0,
+              "username": "lovelaina1201"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131775433079500822",
+        "in_reply_to_user_id": "1903061664137912320",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131747844839342123",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lovelaina1201 教教我"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131747689209749504",
+            "3_2131747689205551104",
+            "3_2131747689213857792",
+            "3_2131747689230749696",
+            "3_2131747689222307840"
+          ]
+        },
+        "author_id": "1903061664137912320",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2131747844839342123",
+        "created_at": "2026-12-12T13:47:46.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T14:47:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131747844839342123"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4YKgwRWcwd",
+              "end": 106,
+              "expanded_url": "https://x.com/lovelaina1201/status/2131747844839342123/photo/1",
+              "media_key": "3_2131747689209749504",
+              "start": 83,
+              "url": "https://t.co/4YKgwRWcwd"
+            },
+            {
+              "display_url": "pic.x.com/4YKgwRWcwd",
+              "end": 106,
+              "expanded_url": "https://x.com/lovelaina1201/status/2131747844839342123/photo/2",
+              "media_key": "3_2131747689205551104",
+              "start": 83,
+              "url": "https://t.co/4YKgwRWcwd"
+            },
+            {
+              "display_url": "pic.x.com/4YKgwRWcwd",
+              "end": 106,
+              "expanded_url": "https://x.com/lovelaina1201/status/2131747844839342123/photo/3",
+              "media_key": "3_2131747689213857792",
+              "start": 83,
+              "url": "https://t.co/4YKgwRWcwd"
+            },
+            {
+              "display_url": "pic.x.com/4YKgwRWcwd",
+              "end": 106,
+              "expanded_url": "https://x.com/lovelaina1201/status/2131747844839342123/photo/4",
+              "media_key": "3_2131747689230749696",
+              "start": 83,
+              "url": "https://t.co/4YKgwRWcwd"
+            },
+            {
+              "display_url": "pic.x.com/4YKgwRWcwd",
+              "end": 106,
+              "expanded_url": "https://x.com/lovelaina1201/status/2131747844839342123/photo/5",
+              "media_key": "3_2131747689222307840",
+              "start": 83,
+              "url": "https://t.co/4YKgwRWcwd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131747844839342123",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131747689209749504"
+          },
+          {
+            "media_key": "3_2131747689205551104"
+          },
+          {
+            "media_key": "3_2131747689213857792"
+          },
+          {
+            "media_key": "3_2131747689230749696"
+          },
+          {
+            "media_key": "3_2131747689222307840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 30,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "老子！第二次！过！6段！了！！！\n第一次6段叠超过99 傻逼消息提示在我打技的时候跳消息提示99.07→98.45\n乱打拉了 切还可以（）\n状态奇佳 大杀四方了今天 https://t.co/4YKgwRWcwd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2131775433079500822",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 869,
+          "following_count": 778,
+          "like_count": 23233,
+          "listed_count": 2,
+          "media_count": 490,
+          "tweet_count": 5749
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T12:32:02.000Z",
+        "description": "我是一位上海某高中的学生 男的\n喜欢音游（phigros osu malody等等） 赛车（f1 gt3之类的）骑车（一窍不通 骑着上下学玩）羽毛球（不是很会打）国际象棋（回坑 致力于回到60准度）等事物\n永远喜欢伊蕾娜 \n喜欢平常简单的事物 也喜欢干一些疯狂的事情\n只是一个梦想落空的笨蛋罢了\n只要是人类就可以互fo（",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/blackna1201",
+                "end": 23,
+                "expanded_url": "https://ngl.link/blackna1201",
+                "start": 0,
+                "url": "https://t.co/oHYU9Nukq9"
+              }
+            ]
+          }
+        },
+        "id": "1903061664137912320",
+        "is_identity_verified": false,
+        "location": "和平国洛贝塔",
+        "most_recent_tweet_id": "2131747844839342123",
+        "name": "ankcalb",
+        "pinned_tweet_id": "2007063729146634649",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903061664137912320/1785980798",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130269137763221504/eJUkvtSP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 319,
+          "following_count": 650,
+          "like_count": 28002,
+          "listed_count": 0,
+          "media_count": 849,
+          "tweet_count": 5684
+        },
+        "url": "https://t.co/oHYU9Nukq9",
+        "username": "lovelaina1201",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

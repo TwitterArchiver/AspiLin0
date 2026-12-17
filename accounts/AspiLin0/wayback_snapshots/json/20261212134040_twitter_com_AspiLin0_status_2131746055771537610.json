@@ -1,0 +1,338 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131583427799584768"
+      ],
+      "media_source_tweet_id": [
+        "2131583464491327865"
+      ]
+    },
+    "author_id": "1360161759257104384",
+    "conversation_id": "2131746055771537610",
+    "created_at": "2026-12-12T13:40:40.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T14:40:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131746055771537610"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1863379412315766784",
+          "start": 3,
+          "username": "XImEI370273"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/vE27hdQUd3",
+          "end": 48,
+          "expanded_url": "https://x.com/XImEI370273/status/2131583464491327865/photo/1",
+          "media_key": "3_2131583427799584768",
+          "start": 25,
+          "url": "https://t.co/vE27hdQUd3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131746055771537610",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2131583427799584768"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 71
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131583464491327865",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @XImEI370273: 谁丢的泡面桶？ https://t.co/vE27hdQUd3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1254,
+        "media_key": "3_2131583427799584768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZTn1X8akAAW2k2.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2131583438289620992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZTn1_Bb0AAy1ax.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2131583446883655680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZTn2fCaYAA5zcY.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2131583456266366976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZTn3B_bMAAaR8A.jpg",
+        "width": 1254
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131583427799584768"
+          ],
+          "media_source_tweet_id": [
+            "2131583464491327865"
+          ]
+        },
+        "author_id": "1360161759257104384",
+        "conversation_id": "2131746055771537610",
+        "created_at": "2026-12-12T13:40:40.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T14:40:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131746055771537610"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1863379412315766784",
+              "start": 3,
+              "username": "XImEI370273"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vE27hdQUd3",
+              "end": 48,
+              "expanded_url": "https://x.com/XImEI370273/status/2131583464491327865/photo/1",
+              "media_key": "3_2131583427799584768",
+              "start": 25,
+              "url": "https://t.co/vE27hdQUd3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131746055771537610",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131583427799584768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 71
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131583464491327865",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @XImEI370273: 谁丢的泡面桶？ https://t.co/vE27hdQUd3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131583427799584768",
+            "3_2131583438289620992",
+            "3_2131583446883655680",
+            "3_2131583456266366976"
+          ]
+        },
+        "author_id": "1863379412315766784",
+        "conversation_id": "2131583464491327865",
+        "created_at": "2026-12-12T02:54:35.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T03:54:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131583464491327865"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vE27hdQUd3",
+              "end": 31,
+              "expanded_url": "https://x.com/XImEI370273/status/2131583464491327865/photo/1",
+              "media_key": "3_2131583427799584768",
+              "start": 8,
+              "url": "https://t.co/vE27hdQUd3"
+            },
+            {
+              "display_url": "pic.x.com/vE27hdQUd3",
+              "end": 31,
+              "expanded_url": "https://x.com/XImEI370273/status/2131583464491327865/photo/2",
+              "media_key": "3_2131583438289620992",
+              "start": 8,
+              "url": "https://t.co/vE27hdQUd3"
+            },
+            {
+              "display_url": "pic.x.com/vE27hdQUd3",
+              "end": 31,
+              "expanded_url": "https://x.com/XImEI370273/status/2131583464491327865/photo/3",
+              "media_key": "3_2131583446883655680",
+              "start": 8,
+              "url": "https://t.co/vE27hdQUd3"
+            },
+            {
+              "display_url": "pic.x.com/vE27hdQUd3",
+              "end": 31,
+              "expanded_url": "https://x.com/XImEI370273/status/2131583464491327865/photo/4",
+              "media_key": "3_2131583456266366976",
+              "start": 8,
+              "url": "https://t.co/vE27hdQUd3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131583464491327865",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131583427799584768"
+          },
+          {
+            "media_key": "3_2131583438289620992"
+          },
+          {
+            "media_key": "3_2131583446883655680"
+          },
+          {
+            "media_key": "3_2131583456266366976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 184,
+          "impression_count": 21500,
+          "like_count": 999,
+          "quote_count": 0,
+          "reply_count": 18,
+          "retweet_count": 71
+        },
+        "reply_settings": "everyone",
+        "text": "谁丢的泡面桶？ https://t.co/vE27hdQUd3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2131746055771537610",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 868,
+          "following_count": 778,
+          "like_count": 23228,
+          "listed_count": 2,
+          "media_count": 490,
+          "tweet_count": 5748
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-02T00:27:41.000Z",
+        "description": "画一些我和ai娘们的故事\n可以和我互fo！\n个人vibe coding爱好者\n所有图片由gpt image2.6制作",
+        "id": "1863379412315766784",
+        "is_identity_verified": false,
+        "location": "马来西亚 雪兰莪州 的士毛月",
+        "most_recent_tweet_id": "2131745389212733923",
+        "name": "CUT Okayu",
+        "pinned_tweet_id": "2131213957965000810",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1863379412315766784/1791651296",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112841393488146432/XqTXgSn-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 893,
+          "following_count": 847,
+          "like_count": 3024,
+          "listed_count": 1,
+          "media_count": 97,
+          "tweet_count": 960
+        },
+        "url": "",
+        "username": "XImEI370273",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

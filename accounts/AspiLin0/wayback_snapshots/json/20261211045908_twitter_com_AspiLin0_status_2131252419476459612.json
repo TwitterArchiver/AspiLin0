@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2131252419476459612",
+    "created_at": "2026-12-11T04:59:08.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T05:59:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131252419476459612"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ovo000h/status…",
+          "end": 62,
+          "expanded_url": "https://twitter.com/ovo000h/status/2130956478517485820",
+          "start": 39,
+          "url": "https://t.co/FOmyaxdQpo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131252419476459612",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130956478517485820",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "缺爱的人将自己的内心渴望投射出去，便每每幻想\n这幻想的每每破灭造成更大的偏激 https://t.co/FOmyaxdQpo"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2131252419476459612",
+        "created_at": "2026-12-11T04:59:08.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T05:59:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131252419476459612"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ovo000h/status…",
+              "end": 62,
+              "expanded_url": "https://twitter.com/ovo000h/status/2130956478517485820",
+              "start": 39,
+              "url": "https://t.co/FOmyaxdQpo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131252419476459612",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130956478517485820",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "缺爱的人将自己的内心渴望投射出去，便每每幻想\n这幻想的每每破灭造成更大的偏激 https://t.co/FOmyaxdQpo"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1972097139896684544",
+        "conversation_id": "2130956478517485820",
+        "created_at": "2026-12-10T09:23:10.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T10:23:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130956478517485820"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130956478517485820",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 280,
+          "impression_count": 72219,
+          "like_count": 3342,
+          "quote_count": 33,
+          "reply_count": 39,
+          "retweet_count": 413
+        },
+        "reply_settings": "everyone",
+        "text": "不要把他人的一些正常行为解读成爱意，有些行为叫作尊重、真诚、善良、温柔、欣赏与体谅。这些都是他人待人的方式，并不代表所有人对你有特殊的感情，更不意味着这些行为都与爱情有关。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2131252419476459612",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128868060798844930/PIYyY2vW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 868,
+          "following_count": 774,
+          "like_count": 23205,
+          "listed_count": 2,
+          "media_count": 489,
+          "tweet_count": 5731
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-28T00:33:09.000Z",
+        "description": "很文明。除非我先被罵。\n私信找我玩呀。",
+        "id": "1972097139896684544",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131161958145745321",
+        "name": "社交孤儿",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113107687928123392/2ZHKUqSE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6809,
+          "following_count": 4,
+          "like_count": 713,
+          "listed_count": 1,
+          "media_count": 3,
+          "tweet_count": 473
+        },
+        "url": "",
+        "username": "ovo000h",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1360161759257104384",
+    "conversation_id": "2132677163883065494",
+    "created_at": "2026-12-15T03:20:33.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T04:20:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132677163883065494"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2105350389403176960",
+          "start": 3,
+          "username": "sben96001"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132677163883065494",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132352934482710912",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sben96001: 见不到面的关系 终归会被能见到面的人所取代"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360161759257104384",
+        "conversation_id": "2132677163883065494",
+        "created_at": "2026-12-15T03:20:33.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T04:20:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132677163883065494"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2105350389403176960",
+              "start": 3,
+              "username": "sben96001"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132677163883065494",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132352934482710912",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sben96001: 见不到面的关系 终归会被能见到面的人所取代"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105350389403176960",
+        "conversation_id": "2132352934482710912",
+        "created_at": "2026-12-14T05:52:11.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T06:52:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132352934482710912"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2132352934482710912",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 4229,
+          "like_count": 157,
+          "quote_count": 3,
+          "reply_count": 9,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "见不到面的关系 终归会被能见到面的人所取代"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T09:40:19.000Z",
+        "description": "问题在于假设",
+        "id": "1360161759257104384",
+        "is_identity_verified": false,
+        "location": "梦之屿 通天塔图书馆",
+        "most_recent_tweet_id": "2132677163883065494",
+        "name": "阿司匹林片也是阿片",
+        "pinned_tweet_id": "2107838397125677136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360161759257104384/1742617414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132116977854390272/8tGTsc0f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 873,
+          "following_count": 783,
+          "like_count": 23351,
+          "listed_count": 2,
+          "media_count": 493,
+          "tweet_count": 5790
+        },
+        "url": "",
+        "username": "AspiLin0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-30T17:34:06.000Z",
+        "description": "/05/不上学日常在英国\n18岁高考折戟后转战二级市场三波单边套现150万。\n努力赚钱包养女朋友中\nAi会员代充：https://t.co/55D2VuUO5q",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "shop.wesley.loan",
+                "end": 80,
+                "expanded_url": "https://shop.wesley.loan/",
+                "start": 57,
+                "url": "https://t.co/55D2VuUO5q"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Mistben96001",
+                "end": 23,
+                "expanded_url": "https://t.me/Mistben96001",
+                "start": 0,
+                "url": "https://t.co/ZMi6Typ5Dm"
+              }
+            ]
+          }
+        },
+        "id": "2105350389403176960",
+        "is_identity_verified": false,
+        "location": "AI代充",
+        "most_recent_tweet_id": "2132646861991464982",
+        "name": "sleep",
+        "pinned_tweet_id": "2130571375689760859",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105350389403176960/1791780270",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132154281193308160/Jd8xVUE2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4851,
+          "following_count": 3701,
+          "like_count": 8866,
+          "listed_count": 4,
+          "media_count": 801,
+          "tweet_count": 16028
+        },
+        "url": "https://t.co/ZMi6Typ5Dm",
+        "username": "sben96001",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
